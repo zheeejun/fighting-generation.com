@@ -1,0 +1,255 @@
+.outerBox{
+    background-image: url(../img/news/news_bg.png);
+    width: 100%;
+    height: 0;
+    padding-bottom: 70%;
+    margin-bottom: 5%;
+    position: relative;
+}
+.outerBox .bgImgDiv {
+    background-image: url(../img/bg_img1.svg), url(../img/bg_img2.svg);
+    background-size: .8%, 5%;
+    background-repeat: no-repeat, no-repeat;
+    background-position: 85% 82%, 12% 90%;
+    width: 100%;
+    height: auto;
+    padding-bottom: 10%;
+    position: absolute;
+    z-index: 1;
+    bottom: 0;
+}
+.outerBox .titleDiv {
+    background-image: url(../img/bg_img1.svg);
+    background-size: .8%;
+    background-repeat: no-repeat ;
+    background-position: 85% 84%;
+    width: 78%;
+    position: relative;
+    margin: 2% auto 14% auto;
+}
+.outerBox  .titleImgBgDiv_T{
+    right: 26%;
+}
+.outerBox  .titleImgBgDiv_R{
+    right: 23%;
+}
+.outerBox .titleDiv span{
+    display: inline-block;
+}
+/*.outerBox .titleDiv .titleBottom {*/
+/*    -webkit-text-stroke: 0.5px #bdbdbd;*/
+/*    color: rgba(255, 255, 255, 0);*/
+/*    position: absolute;*/
+/*    z-index: 1;*/
+/*    font-family: "Oswald", sans-serif;*/
+/*    font-size: 7vw;*/
+/*    font-weight: bold;*/
+/*    font-stretch: normal;*/
+/*    font-style: normal;*/
+/*    line-height: normal;*/
+/*    letter-spacing: normal;*/
+/*    left: 3%;*/
+/*    margin-top: -3%;*/
+/*}*/
+.outerBox .titleDiv .titleBottom {
+    position: absolute;
+    z-index: 1;
+    left: 1%;
+    margin-top: 1%;
+    height: 0;
+    padding-bottom: 13%;
+    width: 80%;
+}
+.outerBox .titleDiv .titleBottom.titleBottomPrivacy{
+    background-image: url(../img/title-privacy-bg.svg);
+}
+.outerBox .titleDiv .titleBottom.titleBottomRules{
+    background-image: url(../img/title-rulesofconduct-bg.svg);
+}
+.outerBox .titleDiv .titleBottom.titleBottomTerms{
+    background-image: url(../img/title-termsofservice-bg.svg);
+    width: 87%;
+}
+.outerBox .titleDiv .titleFront{
+    color: white;
+    position: absolute;
+    z-index: 2;
+    font-family: "Oswald", sans-serif;
+    font-size: 5.5vw;
+    font-weight: bold;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: normal;
+    letter-spacing: normal;
+}
+:lang(pt) .outerBox .titleDiv .titleFront{
+    display: none;
+}
+.pageDiv{
+    width: 80%;
+    margin: 0 auto;
+    padding-top: 10%;
+    position: relative;
+    z-index: 2;
+}
+.contentBox {
+    width: 80%;
+    height: 40vw;
+    border: 5px solid #fbbc04;
+    margin: 0 auto;
+    background-color: black;
+    padding: 1% 2%;
+    color: white;
+}
+.contentBox .os-scrollbar{
+    background-color: #f1f1f1;
+}
+.contentBox .os-theme-dark > .os-scrollbar, .os-theme-light > .os-scrollbar {
+    padding: 1px;
+}
+.contentBox .os-host-resize-disabled.os-host-scrollbar-horizontal-hidden > .os-scrollbar-vertical {
+    top: 1px;
+}
+.os-theme-dark > .os-scrollbar > .os-scrollbar-track > .os-scrollbar-handle {
+    background: rgb(251,188,4);
+}
+.os-theme-dark > .os-scrollbar:hover > .os-scrollbar-track > .os-scrollbar-handle {
+    background: rgb(251,188,4) ;
+}
+.os-scrollbar-handle {
+    width: 75%;
+    margin: 0 12.5%;
+}
+.os-theme-dark > .os-scrollbar-vertical, .os-theme-light > .os-scrollbar-vertical {
+    bottom: 10px;
+    width: 15px;
+}
+.contentBox .os-theme-dark > .os-scrollbar > .os-scrollbar-track > .os-scrollbar-handle,
+.contentBox .os-theme-dark > .os-scrollbar > .os-scrollbar-track > .os-scrollbar-handle:hover {
+    background: rgb(251,188,4);
+}
+.contentBox .os-theme-dark > .os-scrollbar > .os-scrollbar-track > .os-scrollbar-handle, .os-theme-light > .os-scrollbar > .os-scrollbar-track > .os-scrollbar-handle, .os-theme-dark > .os-scrollbar > .os-scrollbar-track, .os-theme-light > .os-scrollbar > .os-scrollbar-track {
+    border-radius: unset;
+}
+.contentBox .contentBoxDivBox{
+    margin: 0 2%;
+}
+
+
+/*pt*/
+:lang(pt) .outerBox {
+    background-image: url(../img/pt/news_bg.png);
+    background-size: 100% 100%;
+}
+:lang(pt) .outerBox .titleDiv .titleBottom.titleBottomPrivacy {
+    background-image: url(../img/pt/title_privacy.svg);
+    width: 90%;
+    padding-bottom: 15%;
+}
+:lang(pt) .outerBox .titleDiv .titleBottom.titleBottomTerms {
+    background-image: url(../img/pt/title_terms.svg);
+    width: 90%;
+    padding-bottom: 15%;
+    margin-top: -1%;
+}
+:lang(pt) .outerBox .titleDiv .titleBottom.titleBottomRules {
+    background-image: url(../img/pt/title_rules.svg);
+    width: 87%;
+}
+
+
+
+/*mobile*/
+@media screen and (max-width:991px){
+    .outerBox {
+        padding-bottom: 160%;
+        padding-top: 20%;
+        margin-bottom: 15%;
+        background-size: cover;
+        background-position: top;
+    }
+    .outerBox .contentBox {
+        width: 90%;
+        height: 0;
+        padding-bottom: 115%;
+    }
+    .outerBox .pageDiv {
+        width: 100%;
+        margin: 0 auto;
+        padding-top: 0;
+    }
+    .outerBox .pageTopDiv {
+        display: flex;
+        flex-direction: column;
+        padding-top: 10%;
+    }
+    .outerBox .bgImgDiv {
+        display: none;
+    }
+    .outerBox .breadcrumbDiv {
+        order: 2;
+        width: 90%;
+        margin: 10% auto 0 auto;
+    }
+    .outerBox .titleDiv{
+        order: 1;
+        width: 98%;
+    }
+    .outerBox .titleDiv .titleFront {
+        font-size: 12vw;
+        width: 100%;
+        text-align: center;
+    }
+    .outerBox .titleDiv .titleBottom {
+        font-size: 14vw;
+        left: 0;
+        text-align: center;
+        margin-top: -3.5%;
+        width: 100%;
+    }
+    .outerBox .titleDiv.titleDiv_R .titleFront{
+        font-size: 10.5vw;
+    }
+    .outerBox .titleDiv.titleDiv_R .titleBottom{
+        font-size: 11vw;
+    }
+    .outerBox .titleDiv.titleDiv_T .titleFront{
+        font-size: 11.5vw;
+    }
+    .outerBox .titleDiv.titleDiv_T .titleBottom{
+        font-size: 12vw;
+    }
+    .outerBox .titleDiv .titleBottom.titleBottomPrivacy ,
+    .outerBox .titleDiv .titleBottom.titleBottomRules ,
+    .outerBox .titleDiv .titleBottom.titleBottomTerms {
+        padding-bottom: 15%;
+        width: 100%;
+        margin-top: 0;
+    }
+    .outerBox .titleDiv .titleBottom.titleBottomPrivacy {
+        padding-bottom: 17%;
+    }
+
+
+    :lang(pt) .outerBox {
+        background-size: cover;
+        background-position: top;
+    }
+    :lang(pt) .outerBox .titleDiv .titleBottom.titleBottomPrivacy {
+        background-image: url(../img/pt/mobile/title_privacy.svg);
+        width: 100%;
+        padding-bottom: 22%;
+    }
+    :lang(pt) .outerBox .titleDiv .titleBottom.titleBottomTerms {
+        background-image: url(../img/pt/mobile/title_terms.svg);
+        width: 100%;
+        padding-bottom: 22%;
+        margin-top: -1%;
+    }
+    :lang(pt) .outerBox .titleDiv .titleBottom.titleBottomRules {
+        background-image: url(../img/pt/mobile/title_rules.svg);
+        width: 100%;
+        padding-bottom: 22%;
+    }
+
+}

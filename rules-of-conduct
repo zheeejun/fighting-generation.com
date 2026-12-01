@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">-->
+<meta name="description" content="SNK: Fighting generation Website">
+<meta name="thumbnail" content="">
+<meta name="keywords" content="SNK,Fighting generation">
+<meta property="og:type" content="website">
+<meta property="og:url" content="">
+<meta property="og:site_name" content="">
+<meta property="og:title" content="SNK: Fighting generation Website">
+<meta property="og:description" content="">
+<meta property="og:image" content="">
+
+<link rel="icon" type="image/png" href="skin/img/favicon.ico" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto+Flex:opsz,wdth,wght@8..144,25..151,100..1000&display=swap" rel="stylesheet">
+
+    <title>Rules of conduct | SNK: Fighting generation Website</title>
+    <link rel="stylesheet" type="text/css" href="skin/css/bootstrap-5.1.3/css/bootstrap.min.css" >
+<link rel="stylesheet" type="text/css" href="skin/css/OverlayScrollbars.css">
+<link rel="stylesheet" type="text/css" href="skin/css/common.css">    <link rel="stylesheet" href="skin/css/other.css">
+</head>
+<body>
+<div class="other_top">
+    <div class="headerBar headerBarPC">
+    <div class="headerBarFront">
+        <div class="headerBarLogo oneSizeBg">
+            <a href="index.html" aria-label="SNK home"><div></div></a>
+        </div>
+        <div class="headerBarMenu">
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" href="news" aria-label="" target="_blank" data-i18n="nav.news">News</a></div>
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" data-name="section_role" href="javascript:void(0);" data-id="2" aria-label="" data-i18n="nav.character">Character</a></div>
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" data-name="section_world" href="javascript:void(0);" data-id="3" aria-label="" data-i18n="nav.world">World</a></div>
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" data-name="section_gaming" href="javascript:void(0);" data-id="4" aria-label="" data-i18n="nav.gaming">Gaming</a></div>
+</div>    </div>
+    <div class="headerBarBefore">
+        <div class="langDiv">
+    <div class="dropdown" id="#langDropDown">
+        <a class="btn btn-secondary dropdown-toggle langMenuLink" href="javascript:void(0);" role="button" id="langMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+            Português
+        </a>
+
+        <ul class="dropdown-menu" aria-labelledby="langMenuLink">
+            <li><a class="dropdown-item languageSel" href="javascript:void(0);" data-id="pt">Português</a></li>
+            <li><a class="dropdown-item languageSel" href="javascript:void(0);" data-id="en">English</a></li>
+        </ul>
+    </div>
+</div>
+<div class="socialDiv">
+    <div class="socialDivBox">
+        <a href="https://www.facebook.com/61558467177354" class="socialDivBtn oneSizeBg oneSizeHover social_meta" aria-label="SNK meta" target="_blank"></a>
+        <a href="https://www.instagram.com/snkfightinggeneration" class="socialDivBtn oneSizeBg oneSizeHover social_ig" aria-label="SNK ig" target="_blank"><div class=""></div></a>
+        <a href="https://www.youtube.com/channel/UCU4TV7Ep3SrqcTrlubDIsEw" class="socialDivBtn oneSizeBg oneSizeHover social_youtube" aria-label="SNK youtube" target="_blank"><div class=""></div></a>
+        <a href="https://www.tiktok.com/@snkfightinggeneration" class="socialDivBtn oneSizeBg oneSizeHover social_tiktok" aria-label="SNK tiktok" target="_blank"><div class=""></div></a>
+    </div>
+</div>    </div>
+</div>
+
+
+<div class="headerBar headerBarM">
+    <div class="headerBarFront">
+        <div class="headerBarLogo oneSizeBg">
+            <a href="index.html" aria-label="SNK home"><div></div></a>
+        </div>
+    </div>
+    <div class="headerBarMenuBtn oneSizeBg close"></div>
+
+    <div class="headerBarMenuBox close">
+        <div class="headerBarMenu">
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" href="news" aria-label="" target="_blank" data-i18n="nav.news">News</a></div>
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" data-name="section_role" href="javascript:void(0);" data-id="2" aria-label="" data-i18n="nav.character">Character</a></div>
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" data-name="section_world" href="javascript:void(0);" data-id="3" aria-label="" data-i18n="nav.world">World</a></div>
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" data-name="section_gaming" href="javascript:void(0);" data-id="4" aria-label="" data-i18n="nav.gaming">Gaming</a></div>
+</div>
+        <div class="langDiv">
+    <div class="dropdown" id="#langDropDown">
+        <a class="btn btn-secondary dropdown-toggle langMenuLink" href="javascript:void(0);" role="button" id="langMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+            Português
+        </a>
+
+        <ul class="dropdown-menu" aria-labelledby="langMenuLink">
+            <li><a class="dropdown-item languageSel" href="javascript:void(0);" data-id="pt">Português</a></li>
+            <li><a class="dropdown-item languageSel" href="javascript:void(0);" data-id="en">English</a></li>
+        </ul>
+    </div>
+</div>
+<div class="socialDiv">
+    <div class="socialDivBox">
+        <a href="https://www.facebook.com/61558467177354" class="socialDivBtn oneSizeBg oneSizeHover social_meta" aria-label="SNK meta" target="_blank"></a>
+        <a href="https://www.instagram.com/snkfightinggeneration" class="socialDivBtn oneSizeBg oneSizeHover social_ig" aria-label="SNK ig" target="_blank"><div class=""></div></a>
+        <a href="https://www.youtube.com/channel/UCU4TV7Ep3SrqcTrlubDIsEw" class="socialDivBtn oneSizeBg oneSizeHover social_youtube" aria-label="SNK youtube" target="_blank"><div class=""></div></a>
+        <a href="https://www.tiktok.com/@snkfightinggeneration" class="socialDivBtn oneSizeBg oneSizeHover social_tiktok" aria-label="SNK tiktok" target="_blank"><div class=""></div></a>
+    </div>
+</div>    </div>
+</div></div>
+<div class="outerBox oneSizeBg">
+
+    <div class="bgImgDiv"></div>
+    <div class="pageDiv">
+        <div class="pageTopDiv">
+            <div class="breadcrumbDiv">
+                <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="index.html" data-i18n="breadcrumb.home">home</a></li>
+                        <li class="breadcrumb-item active" aria-current="page" data-i18n="breadcrumb.rules">rules of conduct</li>
+                    </ol>
+                </nav>
+            </div>
+
+            <div class="titleDiv titleDiv_R">
+                <span class="titleBottom titleBottomRules oneSizeBg"></span>
+                <span class="titleFront" data-i18n="rules.title">RULES OF CONDUCT</span>
+                <span class="titleImgBgDiv titleImgBgDiv_R oneSizeBg"></span>
+            </div>
+        </div>
+
+        <div class="contentBox" >
+            <div data-i18n="[html]rules.text" class="contentBoxDivBox">
+                <p><span style="font-size:14px">1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Introduction</span></p>
+
+                <p><span style="font-size:14px">These Rules of Conduct (the &ldquo;Rules of Conduct&rdquo;) govern both in-game behaviour and certain out-of-game conduct relating to the Users of SNK：Fighting Masters (the &ldquo;Game&rdquo;). These Rules of Conduct are aimed to regulate necessary requirements of Usersbehaviour in a consistent manner to cope with various situations that may arise in the process of providing the Game. These Rules of Conduct supplement, and shall be read together with, the Terms of Service and Privacy Policyof the Game. Capitalised terms used in this Rules of Conduct that are not otherwise defined have the meanings given to them in the Terms of Service and Privacy Policy. Further, matters not specifically mentioned in the Rules of Conduct shall be treated in accordance with the Terms of Service and laws of the relevant jurisdiction.</span><br />
+                    &nbsp;</p>
+
+                <p><span style="font-size:14px">&nbsp;</span></p>
+
+                <p><span style="font-size:14px">2.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Changes to Rules of Conduct</span></p>
+
+                <p><span style="font-size:14px">The Company reserves the right to unilaterally update, change or replace any part of these Rules of Conduct by posting updates or changes to the website i.e.,&nbsp;https://www.facebook.com/SNKFightingMasters/ (the&ldquo;Website&rdquo;).The Companyshall notify the effective date, revised contents and reasons for suchupdate, change or replacement at least seven (7) days prior to the effective date through the Website. If the revised Rules of Conduct may be unfavourable to the Users, the Companyshallnotify the Usersthirty (30) days prior to suchchanges, update or replacement.The date of the last update will always be stated at the bottom of these Rules of Conduct.The Users continued use of or access to the Game following the posting of any changes constitutes acceptance of those changes.If anyUsers fails to comply with revised Rules of Conduct, the Company shall not beliable for any losses incurred due to lack of awareness of the Users.</span></p>
+
+                <p>&nbsp;</p>
+
+                <p><span style="font-size:14px">&nbsp;<br />
+3.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Duties and Responsibilities of the Company</span></p>
+
+                <p><span style="font-size:14px">The Company agrees, undertakes and confirms that the Company shall abide by theduties and responsibilities, such as:</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">3.1.&nbsp;&nbsp;&nbsp;&nbsp;The Companyshallendeavour to eradicate misconducts as statedin these Rules of Conduct to ensure that the Users can enjoy playing the Game;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">3.2.&nbsp;&nbsp;&nbsp;&nbsp;The Companyshall not ask the Usersfor their password;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">3.3.&nbsp;&nbsp;&nbsp;&nbsp;The Company shall promptly review the feedback received through the Company&rsquo;s official customer support centre and official communityand fix the bugs and errors at the earliest;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">3.4.&nbsp;&nbsp;&nbsp;&nbsp;The Companywill not intervene or engage in activities and disputes between and/or among the Users in relation to the Game;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">3.5.&nbsp;&nbsp;&nbsp;&nbsp;The Company at its sole discretion shall restrict the Services if any unusual activities hinder the smooth delivery of Services; and</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">3.6.&nbsp;&nbsp;&nbsp;&nbsp;The Company shall restrict the Services in accordance with the penalty criteria for misconduct as set forth below, for the Users who adversely affects any Services provided or violates these Rules of Conduct.</span><br />
+                    &nbsp;</p>
+
+                <p>&nbsp;</p>
+
+                <p><span style="font-size:14px">4.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Users&rsquo; Responsibilities and Rights</span></p>
+
+                <p><span style="font-size:14px">The Users agree, undertake and confirm that the Users shall strictly abide by these duties and responsibilities, such as:</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">4.1.&nbsp;&nbsp;&nbsp;&nbsp;The Usersshall comply with the Terms of Service, Rules of Conduct and Privacy Policy;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">4.2.&nbsp;&nbsp;&nbsp;&nbsp;The Company reserves all rights about in-game data (characters, items, game currency, etc.) created by the Users when using the Services, and the Users have a limited license to use in-game data consistent with the Terms of Service;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">4.3.&nbsp;&nbsp;&nbsp;&nbsp;The Users shall report to the grievance officer of any discrimination, or any harm caused to the Users while using the Services by the Company or other Users;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">4.4.&nbsp;&nbsp;&nbsp;&nbsp;The Users shall be liable for any loss incurred due to lack of awareness of the updated, changed or replaced Rules of Conduct;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">4.5.&nbsp;&nbsp;&nbsp;&nbsp;The Usersare prohibited from generating any profit viathe Services without prior approval from the Company;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">4.6.&nbsp;&nbsp;&nbsp;&nbsp;Without prior consent from the Company, copying, duplication, modification, translation, publication or other misuse of information obtained through the Game is considered unlawful and strictly prohibited.&nbsp;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">4.7.&nbsp;&nbsp;&nbsp;&nbsp;The Users shall be held liable if the Users submit, post, upload, distribute, or otherwise make available or transmit any content that: (a) is defamatory, abusive, harassing, insulting, threatening, or that could be deemed to be stalking or constitute an invasion of a right of privacy of another person; (b) is bigoted, hateful, or racially or otherwise offensive; (c) is violent, vulgar, obscene, pornographic or otherwise sexually explicit; (d) is illegal or encourages or advocates illegal activity or the discussion of illegal activities with the intent to commit them; (e) any false information; and (f) any information that is not officially announced by the Company that is likely to cause confusion among other Users.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">4.8.&nbsp;&nbsp;&nbsp;&nbsp;The Usersshall notify the Companyof any glitches (such as bugs, system errors, illegal programs, etc.) of the Game and must not exploit and/or propagate such information to other Users. The Users shall be held liable for intentional misconduct, if found transmitting such information to other Users or third parties.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">4.9.&nbsp;&nbsp;&nbsp;&nbsp;The Usersshallmake inquiries, suggestions and requests related to Services through following channels.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">4.9.1.&nbsp;&nbsp;&nbsp;&nbsp;Customer Support Center:<a href="mailto:global-service@softstargames.com.tw">global-service@softstargames.com.tw</a>.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">4.9.2.&nbsp;&nbsp;&nbsp;&nbsp;The Company shall respond promptly to inquiries, suggestions, requests, feedback received through itscustomer center. However, the response may be delayed due to just cause.</span><br />
+                    &nbsp;</p>
+
+                <p>&nbsp;</p>
+
+                <p><span style="font-size:14px">5.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Policies for Misconduct</span></p>
+
+                <p><span style="font-size:14px">In order to provide a fair and pleasant gaming experience for all Users, the Companyhas defined policies which all Users needs to comply with when using the Services. All Users must comply with theseRules of Conduct. Further, Userswho disrespect the dignity of customer service agents or engage in abusive behaviour such as violent language, abusivewords, insult, or sexual harassment that may cause the agents emotional harm, may be subject to a restriction from customer service or even a ban from the Site. Misconduct includes but is not limited to:</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.1.&nbsp;&nbsp;&nbsp;&nbsp;Usage of unauthorized programs or hardware devices<br />
+Usage of unauthorized programs or hardware devices, not permitted by the Company promote unfair game play by using specific mouse or other hardware device (collectively &ldquo;Unauthorized Programs or Devices&rdquo;.The Users may be subjected to stringent penalties, such as permanent ban from using the Services and restrictions on usageof the Service on the Users&#39; hardware devices. If it is brought to the attention of the Company that the Users develop, advertise, trade or distribute Unauthorized Programs or Devices, the Company shall: (i) initiate legal action against the Users; (ii) seek relief from judicial authorities; (ii) initiate an investigation in accordance with relevant laws; and/or (iv) impose penalties within the Game.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.2.&nbsp;&nbsp;&nbsp;&nbsp;Modification of &nbsp;the Game client, servers or Game data&nbsp;<br />
+Unauthorized changes to the Game client (&ldquo;ini&rdquo; file modification, etc.), servers, or data (such as packets) are actions that interfere with Services and violate copyright laws.&nbsp;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.3.&nbsp;&nbsp;&nbsp;&nbsp;Exploitation of the Vulnerabilities in the Game (Bugs and Glitches)<br />
+Users found exploiting the vulnerabilities of the Game shallbe liable tostringentpenalties. The Company reserves the right to remove the VirtualCurrency acquired by unfair means. The Companydefine exploiting bugs and glitches as an act which involves acquiring VirtualCurrency and Virtual Items by exploiting bugs and glitches in the system.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.4.&nbsp;&nbsp;&nbsp;&nbsp;Usage of inappropriate nicknames<br />
+Nicknames that are offensive or may provoke negative imagery are considered to be violative of this Rules of Conduct and appropriate action may be taken against Users who create them. Nicknames that are offensive are, including but not limited to, any nickname that:</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">5.4.1.&nbsp;&nbsp;&nbsp;&nbsp;is sexually explicit or obscene;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">5.4.2.&nbsp;&nbsp;&nbsp;&nbsp;is made with the intention to impersonate the Company or the Company&rsquo;semployee;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">5.4.3.&nbsp;&nbsp;&nbsp;&nbsp;is discriminatory in nature;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">5.4.4.&nbsp;&nbsp;&nbsp;&nbsp;may infringe the trademark or copyright of a third party; and/or</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">5.4.5.&nbsp;&nbsp;&nbsp;&nbsp;is sensitive or is hurtful for any other reason not mentioned above.<br />
+In addition, if the Userschange a few letters of an inappropriate nickname, or try to construct nicknames that are cleverly inappropriate by mixing other characters before and after the letters, thenickname will be immediately changed without the Usersconsent and/or attract penalty.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.5.&nbsp;&nbsp;&nbsp;&nbsp;Usage of inappropriate language</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">5.5.1.&nbsp;&nbsp;&nbsp;&nbsp;Do not use inappropriate language such as profanity, insults, or verbal abuse.Any conduct which the Companydetermines to be offensive to other Users or likely to generate negative perceptions will be considered to be violative of these Rules of Conduct, and will be subject to penalties. Inappropriate language includes but is not limited to:</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">5.5.1.1.&nbsp;&nbsp;&nbsp;&nbsp;Use of profanity or offensive slang, etc.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">5.5.1.2.&nbsp;&nbsp;&nbsp;&nbsp;Expressions or behaviors that constitutes sexually harassment, such as obscene words or sexual descriptions.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">5.5.1.3.&nbsp;&nbsp;&nbsp;&nbsp;Belittling, mocking or criticizing specific regions, religions, races, or individuals with disabilities, etc.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">5.5.1.4.&nbsp;&nbsp;&nbsp;&nbsp;Expressions or behaviours that are threatening or intend to cause fear.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">5.5.1.5.&nbsp;&nbsp;&nbsp;&nbsp;Causing discomfort or aversion to Users by using expressions or communicating in a manner prohibited by theTerms of Services.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">5.5.2.&nbsp;&nbsp;&nbsp;&nbsp;Exploiting chat facility&nbsp;<br />
+Any conduct which the Companydetermines to be interfering with the use of the chat facility by posting excessive content in the chat window or repetitively posting the same content in the chat window will be subject to restrictions in the use of the system.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">5.5.3&nbsp;&nbsp;&nbsp;&nbsp;List of forbidden words<br />
+2g1c、3r0tic、acrotomophilia、ANAL、anilingus、Anus、Apeshit、Arsehole、ass、asshole、Assmunch、bagging、bangbros、bareback、barenaked、Bastard、bdsm、bestiality、bitch、Blowjob、bluewaffle、Bollocks、Boner、Boob、Booty、Breasts、bukkake、bullshit、Butt、Butthole、cLiT、ClItOrI、Cock、cocksucker、Creampie、Cum、cunnilingus、cunt、damn、Deepthroad、DICK、dickhead、Dildo、doggiestyle、DoGgYSsTyLe、doggystyle、Dominatrix、Ejaculat、EROTI、eunuch、Fag、faggot、Fecal、feltch、fetish、fisting、fuck、fucktard、futanari、GANG、gangbang、Genit、goregasm、gspot、g-spot、guro、handjob、hentai、homo、hook、hump、Ignorant、incest、jackoff、Jerk、Jerkoff、jigaboo、jiggaboo、jiggerboo、jizz、kinky、masturb、Menage、milf、missionary、Motherfucker、muffdiving、Nak、Negro、neonazi、Nigga、nigger、Nipple、nud、Octopussy、orgasm、Orgy、Paedophile、panties、panty、Pedobear、Pedophile、Penetrat、Penis、piss、poop、Porn、Pornography、pubes、Pussy、Rape、raping、RaPiSt、rectum、Retard、rimjob、rimming、sadism、schlong、scissoring、scum、semen、Sex、sexo、shemale、shit、slut、sodom、Sodomize、Sodomy、squirt、stick、strap、Strip、STUPID、SUCK、suicide、sultry、swastika、swinger、Tit、Tits、titty、topless、tubgirl、twink、urethra、Urophilia、vagina、vibrator、vorarephilia、voyeur、vulva、wank、wet、Whore、yaoi、Yiffy、zoophilia、erotic、clitoris、Deepthroat、ejaculate、masturbate、nude、wanker、anal、Arsch、Arschloch、Arse、Arsehole、arseholes、ass、asshole、assholes、auschwitz、ausschwitz、Baiser、Bellend、bitch、blow job、Blowjob、Bollocks、Bougnoul、Bullshit、buttfuck、buttfucker、cabron、Chink、Chinky、Cock、cock sucker、Cocks、Cocksucker、comepollas、comepoyas、Cul、Cum、Cunt、cunts、Dick、Dickhead、Dicks、Drecksau、drecksjude、Encul&eacute;、encular、facha、Faggot、falangista、fascista、Fellatio、fick dich、fistfuck、follada、Fook、Fooker、Fooking、Fotze、Foutre、foyada、Fuck、Fucker、Fuckers、Fucking、goatse、heil hitler、Hitler、hooker、Japseye、jilipollas、Jizz、joder、judenmutter、motherfucker、Motherfucking、Nazi、neger、negrata、negrero、negro、Nigga、Nigger、niggers、pedophile、porno、Prick、Pricks、prostitute、Pussy、raghead、ragheads、rape、rattig、rentafuck、rentafuck、retrasada、retrasado、reubeu、ril、rimjob、rimming、rosbif、s&amp;m、slut、sado-masochistic、sadomaso、sadomasochistic、samckdaddy、samen、sandnigger、satan、sausagejockey、scat、scrote、scum、scum、shit、shithead、shitheads、sh&iacute;t、sh!t、sh!te、sh!tes、sh1t、sh1te、sh1thead、sh1theads、shadybackroomdealings、shadydealings、shag、shaggers、shaggin、shagging、shat、shawtypimp、sheep-lover、sheep-lovers、sheep-shaggers、sheepl0ver、sheepl0vers、sheeplover、sheepshaggers、sheethead、sheetheads、shhit、shitass、shitbag、shitbagger、shitbrains、shitbreath、shitcunt、shitdick、shiteater、shited、shitface、shitfaced、shitfuck、shitfucker、shitfull、shithole、shithouse、shiting、shitings、shits、shitspitter、shitstabber、shitstabbers、shitstain、shitted、shitter、shitters、shittiest、shitting、shittings、shitty、shortfuck、shortfuck、shyte、skeet、skullfuck、slag、slanteye、slanteye、slutbag、sluts、slutt、slutting、slutty、slutwear、slutwhore、slutwhore、smagma、smeg、snortingcoke、sonofabitch、sonofbitch、Spunk、Spunkbubble、Tranny、Twat、Wank、Wanker、Whore&nbsp;</span><br />
+                    &nbsp;</p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.6.&nbsp;&nbsp;&nbsp;&nbsp;Cash transactions<br />
+Attempts to engage in cash transactions will lead to ban. This refers to acts determined to have the intent to induce cash or in-kind transactions through nicknames or custom Game mode names, attempts to trade accounts or advertising account trading, cash or in-kind transactions through nicknames, and cash or in-kind transactions using potentially speculative methods or acts determined to have the intent to engage in the same violations.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.7.&nbsp;&nbsp;&nbsp;&nbsp;Promotion or advertisement of any content not related to the Game<br />
+Any conduct by the User whichthe Company determines to be promoting or advertising any contents that are not related to the Game or the Company, will be subject to penalty.This includes any act that the Company determines to constitute using the Game for the purpose of advertising or a purpose other than the original purposes of the Game, such as for profit, sales, advertising, or promotion.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.8.&nbsp;&nbsp;&nbsp;&nbsp;Killing team members<br />
+Killing team membersintentionally is prohibited as it interferes with normal team gameplay and penalties may be imposed if killing team members is determined to be intentional and reoccurring.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.9.&nbsp;&nbsp;&nbsp;&nbsp;Forming a team (By forming teams outside which is allowed by the selected Game mode)<br />
+Intentional teaming up between Users or other teams in ways that the Game is not meant to be playedis an unacceptable behaviour and penalties may be imposed.By creating a team with another Users, who is in violation of these Rules of Conduct such as usage of Unauthorised Programs or Devices, the Users forming such team will be liable to penalties</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.10.&nbsp;&nbsp;&nbsp;&nbsp;Stalking other Users<br />
+Penalties may be imposed if the Usersstalk other Usersin order to interfere with normal gameplay.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.11.&nbsp;&nbsp;&nbsp;&nbsp;Publish Personal Information<br />
+Penalties may be imposed if the Users publish information that identifies another Users (e.g. disclosing Personal Information or Sensitive Personal Data or Information of other Users to third parties or making it publicly available), which is regarded as an act that violates privacy.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.12.&nbsp;&nbsp;&nbsp;&nbsp;Manipulation of match results<br />
+Strong penalties may be imposed on the Users found manipulating the results of the Game by unfair means in exchange for cash, goods and/or services.Further, manipulating other Accounts in addition to one&rsquo;s ownAccount shall also constitute as manipulation andif found or reported, the Users in defaultshall end lose all acquired Virtual Currency and Virtual Items.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.13.&nbsp;&nbsp;&nbsp;&nbsp;Stealing other Users&rsquo; account<br />
+Users may not attempt to or gain access toother Users&rsquo; account. If found or reported, the Users shall be banned from the Game and Services and shall lose access to their own Account.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.14.&nbsp;&nbsp;&nbsp;&nbsp;Away From Keyboard (&ldquo;AFK&rdquo;)<br />
+Penalties may be imposed on Users who go AFK while in a match. Being AFK can place other Users at a disadvantage or otherwise undermine the gameplay experience. Users who AFK repeatedly to earn points or other Account related progression or rewards will be penalized with all account progression and items removed.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.15.&nbsp;&nbsp;&nbsp;&nbsp;Trade/sell Accounts<br />
+Measures will be taken against the act of accessing Accounts that are not in the Users possession and trading or selling the accounts or it&rsquo;s game data without the Company&rsquo;s written approval.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.16.&nbsp;&nbsp;&nbsp;&nbsp;Disturb business operations<br />
+Users who spread false information, abuse the customer service platform, impersonate an employee or conduct any other acts that interferes withthe Company&rsquo;s normal business operations may be permanently banned from the game depending on the seriousness of the misconduct.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.17.&nbsp;&nbsp;&nbsp;&nbsp;Unusual activities in the Game<br />
+If any unusual gameplay patterns are detected, measures could be taken against the Account that performed such action, in order to create a fair gameplay environment.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.18.&nbsp;&nbsp;&nbsp;&nbsp;Other undefined misconduct&nbsp;<br />
+Any action which is not statedin these Rules of Conduct that negatively impacts the delivery of Services or negatively affects other Usersmay be subject to warning and penalty through careful review of the circumstances.</span><br />
+                    &nbsp;</p>
+
+                <p>&nbsp;</p>
+
+                <p><span style="font-size:14px">6.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Penalty Criteria for Misconduct</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">6.1.&nbsp;&nbsp;&nbsp;&nbsp;The forgoing penalty criteria is used to protect the Users&rsquo;enjoyment while playing the game. For more information, please refer to Clause 10(Frequently asked questions) and Annexure set forth.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">6.2.&nbsp;&nbsp;&nbsp;&nbsp;If the Users fail to comply with these Rules of Conduct, the Usersmay be restricted from using the Service without prior notice in accordance with penalty criteria for misconduct (&ldquo;Penalty Criteria for Misconduct&rdquo;).</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">6.3.&nbsp;&nbsp;&nbsp;&nbsp;If the Usersviolation goes over the final attempt listed in the Annexureset forth, permanent ban shall apply.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">6.4.&nbsp;&nbsp;&nbsp;&nbsp;If the Users violate any of the criteria listed in the table below and the Users&#39; Accountis listed in rank mode, the Users&rsquo; Account may be temporarily or permanently removed from the rank.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">6.5.&nbsp;&nbsp;&nbsp;&nbsp;The game behaviours to which these rulesapply include but are not limited to:</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.5.1.&nbsp;&nbsp;&nbsp;&nbsp;Types of Malicious Game Cheating: (i) Using game cheats or illegal plug-in programs; (ii) using illegal third-party software; (iii) illegally modifying the Users&rsquo; files; (iv) Using unofficial users&rsquo; file in the game;(v) using hardware assistance tools that affect game balance; (vi)promoting or selling game cheats in the game; (vii) maliciously exploiting Game&rsquo;s vulnerability points to gain profits; and (viii) running a &quot;gold-farming&quot; account in a studio.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.5.2.&nbsp;&nbsp;&nbsp;&nbsp;Disrupting Game Environment: (i) AFK behaviour;(ii) using uncivilized languages to insult others; (iii) Maliciously spamming chat window with messages; (iv) Maliciously exploiting game bugs that significantly affect the in-Game experiences; and (v)using words that violate national policies and regulations in chat.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">6.6.&nbsp;&nbsp;&nbsp;&nbsp;Anti-cheat statement:<br />
+The Game adopts a &lsquo;zero tolerance&rsquo; attitude towards cheats. Once the cheating behavior is detected, it will be severely punished, and no appeals for unblocking shallbe accepted. Cheaters will not only be banned, but also regularly listed publicly. The Game&#39;s official operations team will continue to optimize the Game&rsquo;s report and feedback systems, and welcomes everyone to report and complain.<br />
+For other types of cheating behaviour within the Game that are not related to Usersmodification, the Companyshall impose punishment according to the severity of the behaviour, such as:<br />
+Penalty Types 1: Mute<br />
+Punishment Duration:1 day, 3 days, 7 days, or 3650 days<br />
+Penalty Types 2: Account Suspension<br />
+Punishment Duration:1 day, 3 days, 7 days, or 3650 days<br />
+Penalty Types 3: Leaderboard Ban (Also clears the player&#39;s ranking points)<br />
+Punishment Duration:1 day, 3 days, 7 days, or 3650 days</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">6.7.&nbsp;&nbsp;&nbsp;&nbsp;The reporting process in the Game is available for Usersto report any negative behaviour encountered during Game, both within and outside the Game.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.7.1.&nbsp;&nbsp;&nbsp;&nbsp;Report Process<br />
+The reporting process during Game is as follows:<br />
+After entering the Game lobby, (1) click on the floating button, (2) click CUSTOMER FEEDBACK, &nbsp;(3) choose the category of problems in the toggle list, (4) type the issue title and issue description, (5) upload the photo in the attachment (this step is optional), and (6) click submit to report any inappropriate behaviour.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">6.8.&nbsp;&nbsp;&nbsp;&nbsp;Generally, the company considers the maximum penalty period set forth in this&nbsp;Clause 6&nbsp;as the most severe penalty for the corresponding action; however, depending on the seriousness of the misconduct, the imposed penalty may become more or less severeincluding legal action taken against the User.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">6.9.&nbsp;&nbsp;&nbsp;&nbsp;The Company may restrict Users from availing the Services if misconduct was found from a specific hardware device in order to maintain fair gaming environment.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">6.10.&nbsp;&nbsp;&nbsp;&nbsp;Any VirtualCurrency, VirtualItems, and other character-related data can be removed if they have been obtained through misconduct; and depending on the seriousness of the misconduct, not only the character data of what has been obtained, but also the User&rsquo;s entire character data may be deleted.</span><br />
+                    &nbsp;</p>
+
+                <p>&nbsp;</p>
+
+                <p><span style="font-size:14px">7.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Recovery policy<br />
+The Company shall not be liable to recover any losses that arise from not following the Rules of Conduct, in-game notices, homepage notices, policies, game systems, etc.</span><br />
+                    &nbsp;</p>
+
+                <p>&nbsp;</p>
+
+                <p><span style="font-size:14px">8.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Operation Policy</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">8.1.&nbsp;&nbsp;&nbsp;&nbsp;Diamond(&ldquo;Diamond&rdquo;) is a Virtual Currency used to purchase items serviced by the Company. When the Users purchase Diamond, the Users purchase a license to use Diamond to make in-Game purchases. Please note that Diamond has no monetary valueand the Users does not own Diamond. The Users cannot transfer Diamond to other Users, and the Users cannot redeem Diamond for any type of actual currency or fiat money.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">8.2.&nbsp;&nbsp;&nbsp;&nbsp;Please find below other details pertaining to the Diamond:</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">8.2.1.&nbsp;&nbsp;&nbsp;&nbsp;&ldquo;Paid Diamond&rdquo; refers to Diamond that ispurchased using real-world currency or Diamond that was included in the bundle product. Users can cancel their purchase in accordance with Clause 8.2.5.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">8.2.2.&nbsp;&nbsp;&nbsp;&nbsp;&ldquo;Bonus Diamond&rdquo; refers to Diamond that are obtained after completing missions from an event or royal pass in the Game and not purchased with real-world currency. Bonus Diamond is non-refundable and cannot be cancelled.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">8.2.3.&nbsp;&nbsp;&nbsp;&nbsp;Diamond top-up is available through the payment service operated by the third-party platform providers. Users can top up Diamond in the units set by the Company.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">8.2.4.&nbsp;&nbsp;&nbsp;&nbsp;Users can purchase VirtualItems with the amount of Diamond the Users have and Virtual Item prices will be deducted from Diamond immediately after making such purchase.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">8.2.5.&nbsp;&nbsp;&nbsp;&nbsp;Company is not obligated to issue any refunds for Paid Diamond except as required by applicable laws or as permitted by a third-party platform&rsquo;s refund policy. The request for refunding Paid Diamond must be made directly through the third-party platform, Company will review and process such request consistent with any applicable laws and the refund policy of third-party platform. Payments made with Bonus Diamond cannot be cancelled. However, there may be limitation on cancelling the purchase if the Users falls under one of the following:</span></p>
+
+                <p style="margin-left:120px"><span style="font-size:14px">8.2.5.1.&nbsp;&nbsp;&nbsp;&nbsp;If theUsers&rsquo;Account is banned in violation of the applicable laws, the Terms of Service, Privacy Policy and/or Rules of Conduct;</span></p>
+
+                <p style="margin-left:120px"><span style="font-size:14px">8.2.5.2.&nbsp;&nbsp;&nbsp;&nbsp;If the Terms of Service or Rules of Conduct or an applicable purchase condition states it is non-refundable; and/or</span></p>
+
+                <p style="margin-left:120px"><span style="font-size:14px">8.2.5.3.&nbsp;&nbsp;&nbsp;&nbsp;If the Diamond is given as a reward for participating in an event or a prize of an event.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">8.2.6.&nbsp;&nbsp;&nbsp;&nbsp;If Users forge, falsify, steals or illegally obtains or uses Diamond, the Users will be penalized.</span><br />
+                    &nbsp;</p>
+
+                <p>&nbsp;</p>
+
+                <p><span style="font-size:14px">9.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bonus/Gift Code(&ldquo;Code&rdquo;) Policy</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">9.1.&nbsp;&nbsp;&nbsp;&nbsp;The Company may provide Codes to allow Users to redeem and use skins, including costume skins, weapon skins, and other in-game contents (Collectively, &ldquo;Contents&rdquo;) either as free of charge or as paid Contents. &ldquo;Gift Code&rdquo; means the Company grants theUsers Codes without any charge, which are used for promotional and marketing purposes. If the Users obtain Codes after participating in an event and/or a tournament, the Company shall consider these Codes as Gift Codes.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">9.2.&nbsp;&nbsp;&nbsp;&nbsp;Users can receive Contents after redeeming Codes from their Accounts. It is strictly prohibited to sell and transfer these Codes under any circumstances.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">9.3.&nbsp;&nbsp;&nbsp;&nbsp;A single Code can only be used once, and after Usersuse/redeem their Codes, they cannot reuse, return, or refund the Codes.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">9.4.&nbsp;&nbsp;&nbsp;&nbsp;The Companyshall not be liable for any damage incurred to the Usersor to third parties if they have acquired Codes through personal sales, trades, or afterof the expiration date.</span><br />
+                    &nbsp;</p>
+
+                <p>&nbsp;</p>
+
+                <p><span style="font-size:14px">10.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Clan Policy</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">10.1.&nbsp;&nbsp;&nbsp;&nbsp;Definitions of terms</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">10.1.1.&nbsp;&nbsp;&nbsp;&nbsp;&ldquo;Clan&rdquo; &nbsp;is a group in which Users of the Game can exchange information and socialize based on their interest and purpose concerning a specific topic.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">10.1.2.&nbsp;&nbsp;&nbsp;&nbsp;&ldquo;Leader&rdquo; shall mean a person who opens, operates, and manages a clan.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">10.1.3.&nbsp;&nbsp;&nbsp;&nbsp;&ldquo;StandardMember&rdquo; shall mean a person who joins the relevant clan and uses the clan service.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">10.2.&nbsp;&nbsp;&nbsp;&nbsp;Since a Clan is created for community activities among users within the Service, the responsibility for its operation and maintenance shall lie with the Users themselves.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">10.3.&nbsp;&nbsp;&nbsp;&nbsp;No support is provided for any artificial replacement of Clans.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">10.4.&nbsp;&nbsp;&nbsp;&nbsp;Warning and closing of clans:</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">10.4.1.&nbsp;&nbsp;&nbsp;&nbsp;Penalties against inappropriate clan names<br />
+These shall be in accordance with Clause 6 &ldquo;Penalty Criteria for Misconduct&rdquo; in these Rules of Conduct.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">10.4.2.&nbsp;&nbsp;&nbsp;&nbsp;Penalties against inappropriate clan activities<br />
+If any of the following clan activities occur, or if the activities of the Leader of Clan or StandardMembers fails to comply with Clause 6 of these Rules of Conduct, the use of the Service may be restricted without prior notice, appropriate actions may be taken, and the relevant Clan shallbe dismantled depending on the level of misconduct.<br />
+Inappropriate Clan activities include but is not limited to:</span></p>
+
+                <p style="margin-left:120px"><span style="font-size:14px">- Charging subscription fees, etc. to Standard members;</span></p>
+
+                <p style="margin-left:120px"><span style="font-size:14px">- Mental or physical damages caused by stealing or impersonating the information of another Clan;</span></p>
+
+                <p style="margin-left:120px"><span style="font-size:14px">- The trademark right or copyright of a third party is violated;</span></p>
+
+                <p style="margin-left:120px"><span style="font-size:14px">- Clan management has exploitedthe Service or used unauthorized or unlawful programs; or</span></p>
+
+                <p style="margin-left:120px"><span style="font-size:14px">- The Clan has encouraged or aided any act of exploitation ofthe Service or using unauthorized or illegal programs.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">Failure by the Leader of Clan and StandardMembers to comply with the above shallbe penalised in accordance with Clause 6 of this Rules of Conduct.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">10.5.&nbsp;&nbsp;&nbsp;&nbsp;If the Leader of a Clan has dismantled the Clan, the Clan cannot be restored.</span><br />
+                    &nbsp;</p>
+
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="footerDivOther">
+    <div class="toTopBtn oneSizeBg"></div>
+<div class="footerLine oneSizeBg"></div>
+<div class="footerDiv">
+    <div class="topDiv">
+        <div class="treatyDiv">
+            <a class="oneSizeHover" href="privacy" aria-label="" target="_blank" data-i18n="[html]footer.privacy_policy">Privacy Policy</a>
+            <a class="oneSizeHover" href="terms-of-service" aria-label="" target="_blank" data-i18n="[html]footer.terms_of_service">Terms of service</a>
+            <a class="oneSizeHover" href="rules-of-conduct" aria-label="" target="_blank" data-i18n="[html]footer.rules_of_conduct">Rules of conduct</a>
+        </div>
+        <div class="logoDiv">
+            <span class="logoDivBox"><img src="skin/img/pt/softstar_logo.png" alt="SNK LOFTSTAR logo" loading="lazy"></span>
+            <span class="logoDivBox logoDivBox">
+                <img id="footer_pt" src="skin/img/logo.png"  alt="SNK logo" loading="lazy">
+                <img id="footer_en" src="skin/img/logo_en.png" alt="SNK logo" loading="lazy">
+            </span>
+        </div>
+        <div class="userDiv">
+            <div class="langDiv">
+    <div class="dropdown" id="#langDropDown">
+        <a class="btn btn-secondary dropdown-toggle langMenuLink" href="javascript:void(0);" role="button" id="langMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+            Português
+        </a>
+
+        <ul class="dropdown-menu" aria-labelledby="langMenuLink">
+            <li><a class="dropdown-item languageSel" href="javascript:void(0);" data-id="pt">Português</a></li>
+            <li><a class="dropdown-item languageSel" href="javascript:void(0);" data-id="en">English</a></li>
+        </ul>
+    </div>
+</div>
+<div class="socialDiv">
+    <div class="socialDivBox">
+        <a href="https://www.facebook.com/61558467177354" class="socialDivBtn oneSizeBg oneSizeHover social_meta" aria-label="SNK meta" target="_blank"></a>
+        <a href="https://www.instagram.com/snkfightinggeneration" class="socialDivBtn oneSizeBg oneSizeHover social_ig" aria-label="SNK ig" target="_blank"><div class=""></div></a>
+        <a href="https://www.youtube.com/channel/UCU4TV7Ep3SrqcTrlubDIsEw" class="socialDivBtn oneSizeBg oneSizeHover social_youtube" aria-label="SNK youtube" target="_blank"><div class=""></div></a>
+        <a href="https://www.tiktok.com/@snkfightinggeneration" class="socialDivBtn oneSizeBg oneSizeHover social_tiktok" aria-label="SNK tiktok" target="_blank"><div class=""></div></a>
+    </div>
+</div>        </div>
+    </div>
+
+    <div class="bottomDiv">
+        <div class="copyDiv"><span>©SNK CORPORATION ALL RIGHTS RESERVED. ©SOFTSTAR GAMES ALL RIGHTS RESERVED.</span></div>
+    </div>
+</div></div>
+<script src="skin/js/jquery-3.6.0.min.js"></script>
+<script src="skin/js/bootstrap-5.1.3/js/bootstrap.bundle.min.js"></script>
+<script src="skin/js/i18next-1.11.2/i18next-1.11.2.min.js"></script>
+<script src="skin/js/lang.js?v=24050201"></script>
+<script src="skin/js/OverlayScrollbars.js"></script>
+<script src="skin/js/top.js"></script>
+<script src="skin/js/other.js"></script>
+
+</body>
+</html>

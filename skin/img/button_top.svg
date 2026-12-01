@@ -1,0 +1,11 @@
+<svg width="70" height="70" viewBox="0 0 70 70" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="35" cy="35" r="33.5" fill="#000" stroke="#FBBC04" stroke-width="3"/>
+    <g clip-path="url(#zjx47rihka)">
+        <path d="M34.563 15.75 17.5 49.875l17.063-10.564 17.062 10.564L34.562 15.75z" fill="#FBBC04"/>
+    </g>
+    <defs>
+        <clipPath id="zjx47rihka">
+            <path fill="#fff" transform="rotate(-90 33.688 16.188)" d="M0 0h34.125v34.125H0z"/>
+        </clipPath>
+    </defs>
+</svg>

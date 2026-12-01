@@ -1,0 +1,275 @@
+.outerBox {
+    height: auto;
+    padding-bottom: 0;
+}
+.contentBox{
+    height: auto;
+}
+.titleDiv .titleFront{
+    background-image: url(../img/title_news.svg);
+    width: 50%;
+    height: 0;
+    padding-bottom: 15%;
+}
+.titleImgBgDiv {
+    display: none !important;
+}
+.breadcrumb-item{
+    color: white;
+}
+
+.newsListBox{
+    width: 100%;
+}
+.newsListBox .newsListTag{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+}
+.newsListBox .newsListTag{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin: 0 auto;
+}
+.newsListBox .newsListTag span {
+    display: inline-block;
+    width: 24%;
+    margin: 0 auto;
+    color: white;
+    font-weight: 900;
+    text-align: center;
+    cursor: pointer;
+    transition: all .3s ease-in-out;
+    padding: 1% 0;
+    font-size: 1.2vw;
+}
+.newsListBox .newsListTag span.active{
+    background-color: #fbbc04;
+    color: black;
+}
+.newsListBox .newsListTag span:hover{
+    background-color: #fbbc04;
+    color: black;
+}
+.newsListBox .newsList{
+    margin-top: 3%;
+}
+.newsListBox .newsList ul{
+    padding-left: unset;
+}
+.newsListBox .newsList ul,
+.newsListBox .newsList ul li {
+    list-style: none;
+    text-decoration: none;
+}
+.newsListBox .newsList ul li {
+    margin: 2.5% 0 1% 1%;
+    border-bottom: 1px solid #fbbc04;
+    width: 98%;
+    padding: 0 1%;
+}
+.newsListBox .newsList ul li a{
+    text-decoration: none;
+    transition: all .3s ease-in-out;
+}
+.newsListBox .newsList ul li:hover a .newsTitle,
+.newsListBox .newsList ul li:active a .newsTitle,
+.newsListBox.newsList ul li:active a .newsDate,
+.newsListBox .newsList ul li:hover a .newsDate{
+    color: #fbbc04;
+}
+.newsListBox .newsList .newsTitle {
+    vertical-align: middle;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: inline-block;
+    color: white;
+    width: 70%;
+    margin: 0 0 .5% 0;
+}
+.newsListBox .newsList .newsDate {
+    text-align: right;
+    color: white;
+    width: 30%;
+    font-weight: 500;
+    display: inline-block;
+}
+
+
+.contentD .titleCDiv{
+    color: #fbbc04;
+    width: 100%;
+    font-size: 1.7vw;
+    font-weight: 900;
+    margin-bottom: 2%;
+}
+.contentD .newsTagDiv{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 5%;
+    width: 100%;
+}
+.contentD .newsTag{
+    background-color: #fbbc04;
+    color: black;
+    padding: .5% 2%;
+    font-weight: 900;
+}
+.contentD .dateDiv{
+    color: white;
+    font-weight: 700;
+    margin-left: 2%;
+}
+.contentD .content_content{
+    width: 100%;
+    color: white;
+}
+.contentD .goBackNews {
+    width: 100%;
+    margin: 20% 0 2% 0;
+    text-align: center;
+}
+.contentD .goBackNewsSpan {
+    background-color: #fbbc04;
+    color: black;
+    display: inline-block;
+    width: 12%;
+    padding: .7% 0 .5% 0;
+    clip-path: polygon(10% 0%, 100% 0, 100% 80%, 100% 70%, 90% 100%, 0 100%, 0% 80%, 0% 30%);
+    text-align: center;
+    font-weight: 900;
+    font-size: 1vw;
+    margin: 0 1%;
+}
+.contentD .goBackNewsSpan:hover,
+.contentD .goBackNewsSpan:active{
+    background-color: #B08403;
+}
+.contentD .goBackNewsSpan.goBackNewsSpanBack {
+    background-color: #C7C7C7;
+}
+.contentD .goBackNewsSpan.goBackNewsSpanBack:hover,
+.contentD .goBackNewsSpan.goBackNewsSpanBack:active{
+    background-color: #8B8B8B;
+}
+
+
+.newsListBox .paginationDiv {
+    text-align: center;
+    margin: 5% auto 0 auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+.newsListBox .paginationDiv {
+    display: flex;
+}
+.newsListBox .paginationDiv .paginationItem {
+    display: flex;
+    background-color: white;
+    border: 1px solid black;
+    color: black;
+    font-family: "Roboto Flex", sans-serif;
+    font-weight: 900;
+    border-radius: 5px;
+    width: 2.2em;
+    height: 2.2em;
+    align-items: center;
+    justify-content: center;
+    transition: all .3s ease-in-out;
+    cursor: pointer;
+    margin: 0 .5%;
+}
+.newsListBox .paginationDiv .paginationItem:hover,
+.newsListBox .paginationDiv .paginationItem:active,
+.newsListBox .paginationDiv .paginationItem.active{
+    background-color: white;
+    border: 1px solid #fbbc04;
+    padding: 1%;
+    color: #fbbc04;
+}
+
+
+/*pt*/
+:lang(pt) .titleDiv .titleFront {
+    background-image: url(../img/pt/title_news.svg);
+    width: 50%;
+    height: 0;
+    padding-bottom: 15%;
+}
+
+/*mobile*/
+@media screen and (max-width: 991px){
+    .outerBox {
+        background-size: cover;
+        background-position: top;
+    }
+    .outerBox .titleDiv .titleFront {
+        background-image: url(../img/mobile/title_news.svg);
+        width: 100%;
+        padding-bottom: 35%;
+    }
+    .outerBox .breadcrumbDiv {
+        margin: 17% auto 0 auto;
+    }
+    .outerBox .contentBox {
+        height: auto;
+        padding-bottom: 0;
+        border: 3px solid #fbbc04;
+    }
+
+
+    .newsListBox .newsListTag span {
+        font-size: 4.5vw;
+    }
+    .newsListBox .newsList .newsTitle ,
+    .newsListBox .newsList .newsDate {
+        font-size: .9em;
+        margin: 2% 0;
+    }
+    .newsListBox {
+        width: 100%;
+        padding: 2% 0;
+    }
+    .newsListBox .paginationDiv .paginationItem {
+        width: 1.5em;
+        height: 1.5em;
+        font-size: .9em;
+    }
+    .newsListBox .paginationDiv {
+        margin: 7% auto 5% auto;
+    }
+
+    .outerBox .contentBox.contentD{
+        padding: 2% 4%;
+    }
+    .contentD .titleCDiv {
+        font-size: 1.7em;
+    }
+    .contentD .newsTagDiv {
+        margin-bottom: 8%;
+    }
+    .contentD .goBackNewsSpan {
+        width: 26vw;
+        font-size: 1em;
+    }
+
+
+    :lang(pt) .outerBox .breadcrumbDiv {
+        margin: 21% auto 0 auto;
+    }
+    :lang(pt) .outerBox {
+        background-size: cover;
+        background-position: top;
+    }
+    :lang(pt) .titleDiv .titleFront {
+        background-image: url(../img/pt/mobile/title_news.svg);
+        padding-bottom: 38%;
+    }
+}

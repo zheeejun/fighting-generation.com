@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">-->
+<meta name="description" content="SNK: Fighting generation Website">
+<meta name="thumbnail" content="">
+<meta name="keywords" content="SNK,Fighting generation">
+<meta property="og:type" content="website">
+<meta property="og:url" content="">
+<meta property="og:site_name" content="">
+<meta property="og:title" content="SNK: Fighting generation Website">
+<meta property="og:description" content="">
+<meta property="og:image" content="">
+
+<link rel="icon" type="image/png" href="skin/img/favicon.ico" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto+Flex:opsz,wdth,wght@8..144,25..151,100..1000&display=swap" rel="stylesheet">
+
+    <title>Privacy | SNK: Fighting generation Website</title>
+    <link rel="stylesheet" type="text/css" href="skin/css/bootstrap-5.1.3/css/bootstrap.min.css" >
+<link rel="stylesheet" type="text/css" href="skin/css/OverlayScrollbars.css">
+<link rel="stylesheet" type="text/css" href="skin/css/common.css">    <link rel="stylesheet" href="skin/css/other.css">
+</head>
+<body>
+<div class="other_top">
+<div class="headerBar headerBarPC">
+    <div class="headerBarFront">
+        <div class="headerBarLogo oneSizeBg">
+            <a href="index.html" aria-label="SNK home"><div></div></a>
+        </div>
+        <div class="headerBarMenu">
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" href="news" aria-label="" target="_blank" data-i18n="nav.news">News</a></div>
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" data-name="section_role" href="javascript:void(0);" data-id="2" aria-label="" data-i18n="nav.character">Character</a></div>
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" data-name="section_world" href="javascript:void(0);" data-id="3" aria-label="" data-i18n="nav.world">World</a></div>
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" data-name="section_gaming" href="javascript:void(0);" data-id="4" aria-label="" data-i18n="nav.gaming">Gaming</a></div>
+</div>    </div>
+    <div class="headerBarBefore">
+        <div class="langDiv">
+    <div class="dropdown" id="#langDropDown">
+        <a class="btn btn-secondary dropdown-toggle langMenuLink" href="javascript:void(0);" role="button" id="langMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+            Português
+        </a>
+
+        <ul class="dropdown-menu" aria-labelledby="langMenuLink">
+            <li><a class="dropdown-item languageSel" href="javascript:void(0);" data-id="pt">Português</a></li>
+            <li><a class="dropdown-item languageSel" href="javascript:void(0);" data-id="en">English</a></li>
+        </ul>
+    </div>
+</div>
+<div class="socialDiv">
+    <div class="socialDivBox">
+        <a href="https://www.facebook.com/61558467177354" class="socialDivBtn oneSizeBg oneSizeHover social_meta" aria-label="SNK meta" target="_blank"></a>
+        <a href="https://www.instagram.com/snkfightinggeneration" class="socialDivBtn oneSizeBg oneSizeHover social_ig" aria-label="SNK ig" target="_blank"><div class=""></div></a>
+        <a href="https://www.youtube.com/channel/UCU4TV7Ep3SrqcTrlubDIsEw" class="socialDivBtn oneSizeBg oneSizeHover social_youtube" aria-label="SNK youtube" target="_blank"><div class=""></div></a>
+        <a href="https://www.tiktok.com/@snkfightinggeneration" class="socialDivBtn oneSizeBg oneSizeHover social_tiktok" aria-label="SNK tiktok" target="_blank"><div class=""></div></a>
+    </div>
+</div>    </div>
+</div>
+
+
+<div class="headerBar headerBarM">
+    <div class="headerBarFront">
+        <div class="headerBarLogo oneSizeBg">
+            <a href="index.html" aria-label="SNK home"><div></div></a>
+        </div>
+    </div>
+    <div class="headerBarMenuBtn oneSizeBg close"></div>
+
+    <div class="headerBarMenuBox close">
+        <div class="headerBarMenu">
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" href="news" aria-label="" target="_blank" data-i18n="nav.news">News</a></div>
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" data-name="section_role" href="javascript:void(0);" data-id="2" aria-label="" data-i18n="nav.character">Character</a></div>
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" data-name="section_world" href="javascript:void(0);" data-id="3" aria-label="" data-i18n="nav.world">World</a></div>
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" data-name="section_gaming" href="javascript:void(0);" data-id="4" aria-label="" data-i18n="nav.gaming">Gaming</a></div>
+</div>
+        <div class="langDiv">
+    <div class="dropdown" id="#langDropDown">
+        <a class="btn btn-secondary dropdown-toggle langMenuLink" href="javascript:void(0);" role="button" id="langMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+            Português
+        </a>
+
+        <ul class="dropdown-menu" aria-labelledby="langMenuLink">
+            <li><a class="dropdown-item languageSel" href="javascript:void(0);" data-id="pt">Português</a></li>
+            <li><a class="dropdown-item languageSel" href="javascript:void(0);" data-id="en">English</a></li>
+        </ul>
+    </div>
+</div>
+<div class="socialDiv">
+    <div class="socialDivBox">
+        <a href="https://www.facebook.com/61558467177354" class="socialDivBtn oneSizeBg oneSizeHover social_meta" aria-label="SNK meta" target="_blank"></a>
+        <a href="https://www.instagram.com/snkfightinggeneration" class="socialDivBtn oneSizeBg oneSizeHover social_ig" aria-label="SNK ig" target="_blank"><div class=""></div></a>
+        <a href="https://www.youtube.com/channel/UCU4TV7Ep3SrqcTrlubDIsEw" class="socialDivBtn oneSizeBg oneSizeHover social_youtube" aria-label="SNK youtube" target="_blank"><div class=""></div></a>
+        <a href="https://www.tiktok.com/@snkfightinggeneration" class="socialDivBtn oneSizeBg oneSizeHover social_tiktok" aria-label="SNK tiktok" target="_blank"><div class=""></div></a>
+    </div>
+</div>    </div>
+</div></div>
+<div class="outerBox oneSizeBg">
+    
+    <div class="bgImgDiv"></div>
+    <div class="pageDiv">
+        <div class="pageTopDiv">
+            <div class="breadcrumbDiv">
+                <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="index.html" aria-label="SNK website" data-i18n="breadcrumb.home" >home</a></li>
+                        <li class="breadcrumb-item active" aria-current="page" data-i18n="breadcrumb.privacy">privacy policy</li>
+                    </ol>
+                </nav>
+            </div>
+
+            <div class="titleDiv">
+                <span class="titleBottom titleBottomPrivacy oneSizeBg"></span>
+                <span class="titleFront" data-i18n="privacy.title">PRIVACY POLICY</span>
+                <span class="titleImgBgDiv oneSizeBg"></span>
+            </div>
+        </div>
+        <div class="contentBox">
+            <div data-i18n="[html]privacy.text" class="contentBoxDivBox">
+
+                <p><span style="font-size:14px">1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Introduction</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">1.1.&nbsp;&nbsp;&nbsp;&nbsp;SOFTSTAR GAMES and its affiliates and related corporations (individually and collectively, the &ldquo;Company&rdquo;) takes its responsibilities under applicable privacy laws and regulations (the &ldquo;Privacy Laws&rdquo;) seriously and is committed to respecting the privacy rights and concerns of all users of the Company&rsquo;s games (&ldquo;Games&rdquo;), website and mobile applications (collectively, the &ldquo;Site&rdquo;) (the Games, Site and the other services referred to in the Terms of Service collectively as the &ldquo;Services&rdquo;). Users refers to a user who registers for an account or who otherwise uses or accesses the Services (individually and collectively, &ldquo;Users&rdquo;). The Company recognizes the importance of the Personal Information and Sensitive Personal Data and Information (as defined hereinafter) the Users have entrusted to the Company and believe that it is the Company&rsquo;s responsibility to properly manage, protect and process the Users Personal Information and Sensitive Personal Data and Information. This policy (&ldquo;Privacy Policy&rdquo;) is designed to assist the Users in understanding how the Company collects, uses, discloses, transfers and/or processes the Personal Information and Sensitive Personal Data and Information provided to the Company and/or possess, whether now or in the future, as well as to assist the Users in making an informed decision before providing the Company with any personal information.&nbsp;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">1.2.&nbsp;&nbsp;&nbsp;&nbsp;Users of the Game and any of its features shall be bound by this Privacy Policy and all its subsequently modified versions.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">1.3.&nbsp;&nbsp;&nbsp;&nbsp;Capitalised terms used in this &ldquo;Privacy Policy&rdquo; that are not otherwise defined have the meanings given to them in the Company&rsquo;s Terms of Service (the &ldquo;Terms of Services&rdquo;) and Company&rsquo;s Rules of Conduct (the &ldquo;Rules of Conduct&rdquo;).</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">1.4.&nbsp;&nbsp;&nbsp;&nbsp;&ldquo;Personal Information&rdquo; including Sensitive Personal Data or Information (as defined hereinafter) is information through which Users can be directly or indirectly identified, such as their name, e-mail address, information made available on social media, telephone number, password, Services purchased, products purchased, etc. (provided that the Company can connect them to the Users&rsquo; email address). It includes limited Personal Information connected with use of the Site e.g. IP address, browser type, operating system, referring domains and exit links.&nbsp;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">1.5.&nbsp;&nbsp;&nbsp;&nbsp;&ldquo;Sensitive Personal Data or Information&rdquo; means such personal information which consists of information relating to:&mdash; (i) password; (ii) financial information such as Bank Account or Credit Card or Debit Card or other payment instrument details; (iii) physical, physiological and mental health condition; (iv) sexual orientation; (v) medical records and history; (vi) Biometric information; (vii) any detail relating to the above clauses as provided to body corporate for providing service; and (viii) any of the information received under above clauses by body corporate for processing, stored or processed under lawful contract or otherwise: Provided that, any information that is freely available or accessible in public domain or furnished under law and regulations for the time being in force shall not be regarded as sensitive personal data or information for the purposes of the Information Technology.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">1.6.&nbsp;&nbsp;&nbsp;&nbsp;The Company respects the privacy of its Users and is committed to protect its Users&rsquo; Personal Information and Sensitive Personal Data or Information in all respects. In this regard, this Privacy Policy describes what information the Company collects at the time of registration or in the future, the purpose, use, disclosure of such information and the reasonable security practices and procedures followed by the Company in respect of Personal Information. This Privacy Policy also explains the Users&rsquo; rights regarding their Personal Information and Sensitive Personal Data or Information and assists the Users in making an informed decision before providing such Personal Information and Sensitive Personal Data or Information.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">1.7.&nbsp;&nbsp;&nbsp;&nbsp;By using the Services or accessing the Site, Users agree to the terms and conditions of this Privacy Policy. The Users hereby consent to the Company&rsquo;s use and disclosure of their Personal Information and Sensitive Personal Data and Information in any manner as described in this Privacy Policy. At any time, the Users have the right to not provide the Company certain information, or withdraw their consent with respect to the collection, processing or disclosure of the same. However, please note that in such cases, the Company reserves the right to limit the Services offered to such Users or refuse the provision of such Services in its entirety.&nbsp;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">1.8.&nbsp;&nbsp;&nbsp;&nbsp;The Company reserves the right to periodically change the Privacy Policy to incorporate such future changes as may be considered appropriate. Any material changes to the Privacy Policy will be posted on the Site and where appropriate, notified to Users by e-mail. The Users continued use of the Services, including making any purchases or orders after such changes shall constitute their consent to such changes made to this Privacy Policy.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">1.9.&nbsp;&nbsp;&nbsp;&nbsp;This Policy applies in conjunction with other notices, contractual clauses, consent clauses that apply in relation to the collection, storage, use, disclosure and/or processing of the Personal Information and Sensitive Personal Data or Information by the Company and is not intended to override those notices or clauses unless the Company state expressly otherwise.<br />
+&nbsp;</span></p>
+
+                <p><br />
+                    <span style="font-size:14px">&nbsp;</span></p>
+
+                <p><span style="font-size:14px">2.&nbsp;&nbsp;&nbsp;&nbsp;Collection Of&nbsp;Personal Information and Sensitive Personal Data or Information</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">2.1.&nbsp;&nbsp;&nbsp;&nbsp;The Company receives Personal Information and Sensitive Personal Data and Information from the Users including but not limited to the following cases:&nbsp;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">2.1.1.&nbsp;&nbsp;&nbsp;&nbsp;Registering an account: The Company stores the information that the Users provide to the Company when Users create an account (&ldquo;Account&rdquo;) on the Site or uses the Services. Additionally, the Company collects and stores such information provided by the Users during the Game or while registering for a contest or Game specific events and any additional information Users may voluntarily provide to the Company;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">2.1.2.&nbsp;&nbsp;&nbsp;&nbsp;Submission of form: The Company stores any information which the Users provide to the Company when Users submit any form, including but not limited to, application forms or other forms relating to any of the Company&rsquo;s products and Services, whether online or by way of a physical form. In addition, when the Users enter into any agreement or provide other documentation or information in respect of their interactions with the Company;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">2.1.3.&nbsp;&nbsp;&nbsp;&nbsp;Interaction: The Company stores data that the Company collects when the Users interact with the Company via telephone calls (which may be recorded), letters, fax, face-to-face meetings, social media platforms and emails, including interaction with the Company&rsquo;s customer service agents;&nbsp;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">2.1.4.&nbsp;&nbsp;&nbsp;&nbsp;Use of the Site: The Company stores details of any pictures/materials shared by Users for publication on social media and details pertaining to any promotion sponsored by the Company. Additionally, the Company collects and stores details pertaining to Users visits to the Site (such as pages visited) and Users interactions including any e-mails that the Company sends to such Users. For more information, please see Clause 5(cookies) below.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">2.1.5.&nbsp;&nbsp;&nbsp;&nbsp;Permission: The Company stores certain information which the Company collects from the Users&rsquo; device when the Users grant permissions on their device to share information with the Game or Site;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">2.1.6.&nbsp;&nbsp;&nbsp;&nbsp;Link to Social Media: The Company collects and stores certain information which it collects when the Users&rsquo; Account is linked with their social media account (the &ldquo;Social Media Account&rdquo;) or other external account or use other social media features, in accordance with the provider&rsquo;s policies;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">2.1.7.&nbsp;&nbsp;&nbsp;&nbsp;Mapping User Journey in the Game: The Company collects certain information while providing the Services to verify Users&rsquo; identity, date and type of Service request. The Company collects such information from the transactions made on Games or Site or with the Company&rsquo;s authorized third-party payment service providers; and</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">2.1.8.&nbsp;&nbsp;&nbsp;&nbsp;Feedback: The Company collects information pertaining to the Users name, email address and any other media, as provided by the Users during the process of providing feedback.<br />
+&nbsp;<br />
+&nbsp;</span></p>
+
+                <p><br />
+                    <span style="font-size:14px">&nbsp;</span></p>
+
+                <p><span style="font-size:14px">3.&nbsp;&nbsp;&nbsp;&nbsp;Types of Personal Information and Sensitive Personal Data or Information Collected</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">3.1.&nbsp;&nbsp;&nbsp;&nbsp;The Personal Information and Sensitive Personal Data and Information collected by the Company includes but is not limited to:</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">3.1.1.&nbsp;&nbsp;&nbsp;&nbsp;Name, username and user ID;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">3.1.2.&nbsp;&nbsp;&nbsp;&nbsp;Contact information (including email address, telephone number, and/or address);</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">3.1.3.&nbsp;&nbsp;&nbsp;&nbsp;Transaction information, including bank account and payment information where applicable and subject to applicable laws;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">3.1.4.&nbsp;&nbsp;&nbsp;&nbsp;Chat details and other information about the people and accounts the Users&rsquo; interact with;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">3.1.5.&nbsp;&nbsp;&nbsp;&nbsp;Gender, age, and/or date of birth;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">3.1.6.&nbsp;&nbsp;&nbsp;&nbsp;Information sent by or associated with the device(s) used to access the Services;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">3.1.7.&nbsp;&nbsp;&nbsp;&nbsp;Photographs or audio or video content that the Users submit to use the Services;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">3.1.8.&nbsp;&nbsp;&nbsp;&nbsp;Location related information, including IP address;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">3.1.9.&nbsp;&nbsp;&nbsp;&nbsp;Government issued identification or other identification the Users share, where applicable;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">3.1.10.&nbsp;&nbsp;&nbsp;&nbsp;Marketing and communications data, such as the Users&rsquo; preferences in receiving marketing materials, communication preferences and history of communications with the Company and its service providers;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">3.1.11.&nbsp;&nbsp;&nbsp;&nbsp;Survey responses, competition, contest or tournament related information, and/or other information provided by the Users to the Company;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">3.1.12.&nbsp;&nbsp;&nbsp;&nbsp;Any other information provided by the Users while using the Services, including information shared via any linked Social Media Account; and</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">3.1.13.&nbsp;&nbsp;&nbsp;&nbsp;Usage and transaction data, including data of the activities, orders, use of the Services and the advertising and other content the Users engage with.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">3.2.&nbsp;&nbsp;&nbsp;&nbsp;The Users agrees not to submit any information to the Company which is inaccurate or misleading, and the Users agrees to inform the Company of any inaccuracies or changes to such information. Subject to applicable law, the Company reserves the right at its sole discretion to request for further documentation to verify the information provided by the Users.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">3.3.&nbsp;&nbsp;&nbsp;&nbsp;If the Users link their Account to their Social Media Account or use any of the Company&rsquo;s social media features, the Company may access and use information which the Users have voluntarily provided to their Social Media Account provider in accordance with such provider&rsquo;s policies, subject to this Privacy Policy.&nbsp;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">3.4.&nbsp;&nbsp;&nbsp;&nbsp;If the Users do not wish the Company to collect the information in accordance with Clause 3, the Users may opt out at any time by notifying the Company in writing. For further information on opting out, please see Clause 12(withdrawal of consent, request access to or update information) below. Please note, that opting out or withdrawing consent for the Company to collect, use or process Personal Information may affect the Users use of the Services and Company&rsquo;s ability to effectively deliver the Services.<br />
+&nbsp;</span></p>
+
+                <p><br />
+                    <span style="font-size:14px">&nbsp;</span></p>
+
+                <p><span style="font-size:14px">4.&nbsp;&nbsp;&nbsp;&nbsp;Collection Of Other Data:</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">4.1.&nbsp;&nbsp;&nbsp;&nbsp;The Company collects and stores data pertaining the information sent from the Users&rsquo; device which may include data collected by the web server when the Users&rsquo; use the Services. This typically includes without limitation: device&rsquo;s internet protocol (IP) address, computer/mobile device operating system and browser type, type of mobile device, the characteristics of the mobile device, the unique device identifier (UDID) or mobile equipment identifier (MEID), the address of a referring web site (if any)and the pages visited on the Site and the times of visit. For more information, please see Clause 5(Cookies) below.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">4.2.&nbsp;&nbsp;&nbsp;&nbsp;The Site may collect precise information about the location of the Users&rsquo; device using technologies such as GPS, Wi-Fi, etc. The Company shall collect, use, disclose and/or process this information for one or more purposes including, without limitation, location-based services requested by the Users or to deliver relevant content based on the Users&rsquo; location or to allow the Users to share their location to other Users as part of the Services. For most mobile devices, the Users may be able to withdraw their consent to provide such information through their device settings. Please contact the mobile device service provider or the device manufacturer for clarification on such settings changes.<br />
+&nbsp;<br />
+&nbsp;</span></p>
+
+                <p>&nbsp;</p>
+
+                <p><span style="font-size:14px">5.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;COOKIES</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.1.&nbsp;&nbsp;&nbsp;&nbsp;The Company uses cookies and other technology like pixel tags. Cookies are small files which are sent from the Site and then stored on Users&rsquo; devices. Pixel tags, also called web beacons are clear image (i.e. non-visible) files that may be placed on the Site which request information from Users&rsquo; devices (collectively, &ldquo;Cookies&rdquo;).</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.2.&nbsp;&nbsp;&nbsp;&nbsp;The Company sometimes collects anonymous information from visits to the Site and uses this data to analyse trends and statistics and to help provide better customer service. This anonymous information is sometimes known as &ldquo;clickstream data&rdquo;.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.3.&nbsp;&nbsp;&nbsp;&nbsp;Cookies may be set in Users&rsquo; devices when the Users access the Site or may be set when Users visit third-party websites or Site.&nbsp;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.4.&nbsp;&nbsp;&nbsp;&nbsp;The Company is an authorized service provider and its advertising partners may from time to time implement Cookies or other features to allow the Company or third parties to collect or share information in connection with the use of the Services. These features help the Company improve the Services, offer new services and features, and/or enable the Company&rsquo;s advertising partners serve more relevant content to the Users, including through remarketing, subject to applicable law.&nbsp;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.5.&nbsp;&nbsp;&nbsp;&nbsp;Cookies are identifiers transferred to the Users&rsquo; computer or mobile device that record data about the Users&rsquo; computer or device, how and when the Services or websites are used or visited, by how many people and other activity within the Company&rsquo;s Site and Games. The Company may link Cookie information to Personal Information and Sensitive Personal Data or Information. Cookies may also link to information regarding the items the Users have selected for purchase, pages the Users have viewed, or games the Users have played. Depending on the relevant Services, this information shall be used to keep track of the Users&rsquo; shopping cart, to deliver content specific to the Users&rsquo; interests, to enable the Company or its third party advertising partners to serve advertisements through the Services or on sites across the internet, and to monitor usage of the Services.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.6.&nbsp;&nbsp;&nbsp;&nbsp;If the Users do not wish to accept Cookies or web beacons, Users are free to modify the settings or adjust the same as per the Users&rsquo; preferences. However, please note that changing such settings in the Site may affect Users&rsquo; experience therein and the Company&rsquo;s ability to effectively deliver the Services.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.7.&nbsp;&nbsp;&nbsp;&nbsp;The Users may be able to opt out of personalized advertisements on some mobile applications by following the instructions for Android and iOS.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">5.8.&nbsp;&nbsp;&nbsp;&nbsp;Types of Cookies&nbsp;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">5.8.1.&nbsp;&nbsp;&nbsp;&nbsp;The Company uses Cookies for different purposes, which can be categorised as follows:</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">&bull;&nbsp;&nbsp;&nbsp;&nbsp;Required Cookies: These Cookies enable the Users to navigate the Site and use its features, such as accessing secure areas of the Site and using the Company Services. Each time a User logs into the Services, a Cookie containing an encrypted, unique identifier tied to the Users&rsquo; Account is placed on the Users&rsquo; browser. These Cookies allow the Company to uniquely identify the Users when using the Site and to process the online transactions and requests.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">&bull;&nbsp;&nbsp;&nbsp;&nbsp;Functional Cookies: These Cookies are required for the Site to function. They include, for example, Cookies that enable Users to log in. They may also enable the Company to recognize Users when Users return to the Site and store information about Users preferences, so they allow the Company to customize the Site according to individual preferences (such as the language chosen by the Users, changes made to text size and fonts, etc.). the Company uses local shared objects, also known as &ldquo;Flash&rdquo; cookies, to store the Users&rsquo; preferences or display content based upon what Users view on the Site to personalize Users&rsquo; visit.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">&bull;&nbsp;&nbsp;&nbsp;&nbsp;Performance Cookies: These Cookies collect information about how the Users use the Site, including which pages the Users go to most often and if they receive error messages from certain pages. These Cookies do not collect information that individually identifies a User. All information these Cookies collect is aggregated and anonymous. It is only used to improve how the Company&rsquo;s Site functions and performs. From time to time, the Company engage third-parties to track and analyze usage and volume statistical information from individuals who visit the Site. The Company may also utilize &ldquo;Flash&rdquo; cookies for these purposes.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">&bull;&nbsp;&nbsp;&nbsp;&nbsp;Targeting/Advertising Cookies: The Company may engage third-parties to track and analyze usage and volume statistical information from the Users who visit the Site. The Company may use Cookies delivered by third-parties to track the performance of the Company&rsquo;s advertisements, such as Google Analytics. For example, these Cookies remember which browsers have visited the Site. The information provided to third-parties does not include Personal Information and Sensitive Personal Data or Information, but this information may be re-associated with Personal Information and Sensitive Personal Data or Information after the Company receive it.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">&bull;&nbsp;&nbsp;&nbsp;&nbsp;Analytical Cookies: These Cookies analyze how the Users navigate around the Site (pages visited, links used etc.) or use e-mails the Company sends to the Users. They enable the Company to better understand the interests of the Users and to improve the Site.&nbsp;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">&bull;&nbsp;&nbsp;&nbsp;&nbsp;Third-party advertising: The Company uses third-party service providers to display advertisements (banners or links) on behalf of the Company across the internet. These advertising service providers may collect information about visits to the Site and interactions with the Services, as well as User visits to other websites. Such information does not include user names, addresses, e-mail addresses but may contain Site related information.&nbsp;<br />
+&nbsp;<br />
+&nbsp;<br />
+&nbsp;<br />
+&nbsp;</span></p>
+
+                <p><span style="font-size:14px">6.&nbsp;&nbsp;&nbsp;&nbsp;Usage Of The Information:</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">6.1.&nbsp;&nbsp;&nbsp;&nbsp;The Company may collect, use, disclose and/or process Personal Information and Sensitive Personal Data and Information for one or more of the following purposes (collectively, the &ldquo;Purposes&rdquo;):</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.1.&nbsp;&nbsp;&nbsp;&nbsp;to consider and/or process the Users application/transaction with the Company or the Users&rsquo; transactions or communications with third parties via the Services;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.2.&nbsp;&nbsp;&nbsp;&nbsp;to manage, operate, provide and/or administer the Users&rsquo; use of and/or access to the Services(including, without limitation, Users preferences), as well as the Users&rsquo; relationship and Account with the Company;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.3.&nbsp;&nbsp;&nbsp;&nbsp;to respond to, process, deal with or complete a transaction and/or to fulfil Users&rsquo; requests for certain products and Services and notify the Users of Service issues and unusual Account actions;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.4.&nbsp;&nbsp;&nbsp;&nbsp;to enforce the Terms of Service or any applicable end user license agreements;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.5.&nbsp;&nbsp;&nbsp;&nbsp;to protect personal safety and the rights, property or safety of others;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.6.&nbsp;&nbsp;&nbsp;&nbsp;for identification and/or verification;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.7.&nbsp;&nbsp;&nbsp;&nbsp;to maintain, administer and improve any software updates and/or other updates, to support the Services, including troubleshooting, reporting or addressing any issues (e.g., to respond to errors or crash reports) that may be required from time to time to ensure the smooth running of the Services;&nbsp;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.8.&nbsp;&nbsp;&nbsp;&nbsp;to deal with or facilitate customer service, carry out the Users&rsquo; instructions, deal with or respond to any enquiries given by (or purported to be given by) or on behalf of the Users;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.9.&nbsp;&nbsp;&nbsp;&nbsp;to contact or communicate with the Users via voice call, text message and/or fax message, email and/or postal mail or otherwise for the purposes of administering and/or managing the Users&rsquo; relationship with the Company or usage of the Services, such as but not limited to communicating administrative information to the Users relating to the Services. The Users acknowledge and agree that such communication could be by way of the mailing of correspondence, documents or notices, which could involve disclosure of certain personal information to bring about delivery of the same as well as on the external cover of envelopes/mail packages;&nbsp;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.10.&nbsp;&nbsp;&nbsp;&nbsp;to allow other users to interact, communicate, or connect with other Users, to notify the Users when other Users have sent a private message or posted a comment for the Users via the Games or Site;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.11.&nbsp;&nbsp;&nbsp;&nbsp;to conduct research, analyze and for development activities (including, but not limited to, data analytics, surveys, product and service development and/or profiling), to analyze the usage the Services, to improve the Services or products and/or to enhance customer experience;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.12.&nbsp;&nbsp;&nbsp;&nbsp;to allow for advertising and other audits and surveys (via offline and online surveys, including on third parties platforms (e.g. Google Forms), among other things, validate the size and composition of the Company target audience, and understand their experience with the Services;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.13.&nbsp;&nbsp;&nbsp;&nbsp;for marketing and advertising permissible under applicable law, and in this regard, to recommend products and/or services relevant to the Users&rsquo; interests, notifying the Users by various mediums and modes (including email or SMS) of communication marketing and promotional information and materials relating to products and/or services (including, without limitation, products and/or services of third parties with whom the Company may collaborate or tie up with) that the Company may be selling, marketing or promoting, whether such products or services exist now or are created in the future. The Users can unsubscribe from receiving marketing information at any time by using the unsubscribe function within the electronic marketing material. The Company may use the Users contact information to send newsletters or marketing materials;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.14.&nbsp;&nbsp;&nbsp;&nbsp;to respond to legal proceedings or to comply with or as required by any applicable law, governmental or regulatory requirements of any relevant jurisdiction, including, without limitation, meeting the requirements to make disclosure under the requirements of any law binding on the Company;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.15.&nbsp;&nbsp;&nbsp;&nbsp;to produce statistics and research for internal and statutory reporting and/or record-keeping requirements;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.16.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;to carry out due diligence or other screening activities (including, without limitation, background checks) in accordance with legal or regulatory obligations or the Company&rsquo;s risk management procedures that may be required by law or as per the Company&rsquo;s policies;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.17.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;to audit the Services or the Company&#39;s business;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.18.&nbsp;&nbsp;&nbsp;&nbsp;to prevent or investigate any actual or suspected violations of the Terms of Service, fraudulent or unlawful activity, omission or misconduct, whether relating to the usage of the Services or any other matter arising from the Users relationship with the Company;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.19.&nbsp;&nbsp;&nbsp;&nbsp;to store, host, back up (whether for disaster recovery or otherwise) of Personal Information, whether within or outside of the Users&rsquo; jurisdiction;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.20.&nbsp;&nbsp;&nbsp;&nbsp;to deal with and/or facilitate a business asset transaction or a potential business asset transaction, where such transaction involves the Company or a third party as a participant. A &ldquo;business asset transaction&rdquo; refers to the purchase, sale, lease, merger, amalgamation or any other acquisition, disposal, transfer of or financing of an organization or a portion of an organization or of a portion of or all of any of the business, business activities, or assets of an organization;&nbsp;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.21.&nbsp;&nbsp;&nbsp;&nbsp;to verify the Users&rsquo; qualification and/or to submit the Users&rsquo; application/request when the Users register for participation in the game specific contests, events or tournaments, and to give rewards where applicable;&nbsp;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.22.&nbsp;&nbsp;&nbsp;&nbsp;to protect the security or integrity of the Site and the Company&rsquo;s business;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.23.&nbsp;&nbsp;&nbsp;&nbsp;to help learn more about the Users&rsquo; preferences (to enable the personalization of the Site or any offers according to Users interest and preference), to help address problems with and improve the Site, to analyze trends and statistics, interact with banks and financial institutions and to present content with the most clarity and usability; and</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">6.1.24.&nbsp;&nbsp;&nbsp;&nbsp;other purposes which are permissible under applicable law and which the Company shall notify the Users at the time of obtaining consent.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">6.2.&nbsp;&nbsp;&nbsp;&nbsp;The Users acknowledge, consent and agree that the Company may access, preserve and disclose Account information and content if required to do so by law or pursuant to an order of a court or by any governmental or regulatory authority having jurisdiction over the Company or in a good faith belief that such access preservation or disclosure is reasonably necessary to: (a) comply with legal process; (b) comply with a request from any governmental or regulatory authority having jurisdiction over the Company, (c) enforce the Terms of Service or this Privacy Policy; (d) respond to any threatened or actual claims asserted against the Company or other claim that any Content violates the rights of third parties; (e) respond to the requests for customer service; or (f) protect the rights, property or personal safety of the Company, Users and/or the public.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">6.3.&nbsp;&nbsp;&nbsp;&nbsp;As the purposes for which the Company may collect, use, disclose or process Personal Information depend on the circumstances at hand, such purpose may not appear above. However, the Company shall notify the Users of such other purpose at the time of obtaining consent, unless processing of the applicable data without consent is permitted by the Privacy Laws.<br />
+&nbsp;<br />
+&nbsp;<br />
+&nbsp;</span></p>
+
+                <p>&nbsp;</p>
+
+                <p><span style="font-size:14px">7.&nbsp;&nbsp;&nbsp;&nbsp;Protection and Retention of Information</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">7.1.&nbsp;&nbsp;&nbsp;&nbsp;The Company implements a variety of security measures and operational controls, and strive to ensure the security, integrity and privacy of Users&rsquo; Personal Information and Sensitive Personal Data or Information and to protect Personal Information against unauthorized access, use, disclosure, alteration or destruction stored. The Company&rsquo;s databases are stored on servers secured behind a firewall; access to such servers being password-protected and strictly limited based on a need-to-know basis. However, the Company understands that no security system is impenetrable and does not guarantee of security of its database, and as such disclaims all responsibility for any breach of security or any action of any third-parties that are receiving Users&rsquo; Personal Information and Sensitive Personal Data or Information.&nbsp;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">7.2.&nbsp;&nbsp;&nbsp;&nbsp;The Company retains Personal Information and Sensitive Personal Data and Information in accordance with the Privacy Laws and/or other applicable laws. That is, the Company shall destroy or anonymize Personal Information when it is reasonably determined that: (i) the purpose for which that Personal Information was collected is no longer being served by the retention of such information; (ii) retention is no longer necessary for any legal or business purposes; and (iii) no other legitimate interest warrant further retention of such Personal Information. If the Users cease using the Services, or permission to use the Services is terminated or withdrawn, the Company may continue storing, using and/or disclosing Personal Information and Sensitive Personal Data and Information in accordance with this Privacy Policy and the Company obligations under the Privacy Laws. Subject to applicable law, the Company may securely dispose the Personal Information and Sensitive Personal Data and Information without prior notice to the Users.<br />
+&nbsp;<br />
+&nbsp;<br />
+&nbsp;<br />
+&nbsp;</span></p>
+
+                <p><span style="font-size:14px">8.&nbsp;&nbsp;&nbsp;&nbsp;Disclosure and Sharing Of Information:</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">8.1.&nbsp;&nbsp;&nbsp;&nbsp;The Company shall disclose the Personal Information and Sensitive Personal Data or Information to third party service providers, agents and/or other third parties, for one or more of the above-stated Purposes. Such third party service providers, agents and/or affiliates or related corporations and/or other third parties would be processing the Personal Information and Sensitive Personal Data and Information either on the Company&rsquo;s behalf or otherwise, for one or more of the above-stated Purposes. Such third parties include, without limitation:</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">8.1.1.&nbsp;&nbsp;&nbsp;&nbsp;the Company&#39;s subsidiaries;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">8.1.2.&nbsp;&nbsp;&nbsp;&nbsp;other users of our Services in connection with the usage of the Services and for one or more of the above-stated Purposes;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">8.1.3.&nbsp;&nbsp;&nbsp;&nbsp;contractors, agents, service providers and other third parties in connection with the Company. These include but are not limited to those which provide administrative or other services to the Company such as mailing houses, game development partners, payment or financial services providers, advertising and marketing partners, telecommunication companies, game development partners, information technology companies, and data centres;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">8.1.4.&nbsp;&nbsp;&nbsp;&nbsp;governmental or regulatory authorities having jurisdiction over the Company or as otherwise permitted under Clause 6.2;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">8.1.5.&nbsp;&nbsp;&nbsp;&nbsp;a buyer or other successor in the event of a merger, divestiture, restructuring, reorganization, dissolution or other sale or transfer of some or all of the Company&rsquo;s assets, whether as a going concern or as part of bankruptcy, liquidation or similar proceeding, or transition of any of the Services, in which Personal Information and Sensitive Personal Data or Information held by the Company is among the assets transferred; or to a counterparty in a business asset transaction that the Company is involved in, including any entity which succeeds or to which the Company transfer the operation of the Services; and</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">8.1.6.&nbsp;&nbsp;&nbsp;&nbsp;third parties to whom disclosure by the Company is for one or more of the Purposes and such third parties would in turn be collecting and processing the Personal Information for one or more of the Purposes.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">8.2.&nbsp;&nbsp;&nbsp;&nbsp;The Company may, among other things, disclose the Users&rsquo; gaming history and/or disclosing records showing which games were viewed or accessed by which IP addresses. The Company may also share statistical and demographic information of the Users and their use of the Services with advertising partners and third party suppliers of advertisements, remarketing, and other programming subject to the applicable law.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">8.3.&nbsp;&nbsp;&nbsp;&nbsp;Additionally, the Users may elect to export their user activity feeds as RSS feeds which may be subscribed to by other Users, which may include information regarding game play, installation of games, connections with other users and other information about the Users account activity which is published as a feed on the Site or Games.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">8.4.&nbsp;&nbsp;&nbsp;&nbsp;For the avoidance of doubt, in the event that Privacy Laws or other applicable laws permit an organization such as the Company to collect, use or disclose Personal Information without the Users&rsquo; consent, such permission granted by the laws shall continue to apply.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">8.5.&nbsp;&nbsp;&nbsp;&nbsp;Third parties may unlawfully intercept or access Personal Information and Sensitive Personal Data or Information transmitted to or contained on the site, technologies may malfunction or not work as anticipated, or someone might access, abuse or misuse information through no fault of the Company. The Company will nevertheless deploy reasonable security arrangements to protect the Users&rsquo; Personal Information and Sensitive Personal Data and Information as required by the Privacy Laws; however there can inevitably be no guarantee of absolute security such as but not limited to when unauthorized disclosure arises from malicious and sophisticated hacking by malcontents through no fault of the Company. For more information, please see the Company&rsquo;s policy on protection and retention of information above.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">8.6.&nbsp;&nbsp;&nbsp;&nbsp;In compliance with the Privacy Laws, the Company will take reasonable steps to ensure that all dealings in Personal Information and Sensitive Personal Data or Information, shall be:</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">8.6.1.&nbsp;&nbsp;&nbsp;&nbsp;processed lawfully, fairly and in a transparent manner;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">8.6.2.&nbsp;&nbsp;&nbsp;&nbsp;obtained only with the consent of the information provider;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">8.6.3.&nbsp;&nbsp;&nbsp;&nbsp;available for review by the information provider, as and when requested;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">8.6.4.&nbsp;&nbsp;&nbsp;&nbsp;kept secure against unauthorized or unlawful processing and against accidental loss, destruction or damage, as per the prescribed standards;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">8.6.5.&nbsp;&nbsp;&nbsp;&nbsp;collected for specified, explicit and legitimate purposes and not further processed in a manner that is incompatible with those purposes; and</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">8.6.6.&nbsp;&nbsp;&nbsp;&nbsp;collected, only when:</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">&bull;&nbsp;&nbsp;&nbsp;&nbsp;the information is collected for a lawful purpose connected with a function or activity of the Company; and</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">&bull;&nbsp;&nbsp;&nbsp;&nbsp;the collection of the sensitive personal data or information is considered necessary for that purpose.<br />
+&nbsp;<br />
+&nbsp;<br />
+&nbsp;<br />
+&nbsp;</span></p>
+
+                <p><span style="font-size:14px">9.&nbsp;&nbsp;&nbsp;&nbsp;Information Collected By Third Parties&nbsp;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">9.1.&nbsp;&nbsp;&nbsp;&nbsp;The Site and Games use Google Analytics, a web analytics service provided by Google, Inc. (&quot;Google&quot;). Google Analytics uses cookies, which are text files placed on the Users device, to help the website analyze how Users use the Services. The information generated by the cookie about the usage of the Services or device (including IP address) will be transmitted to and stored by Google on servers in the United States. Google will use this information for the purpose of evaluating the Users use of the Services, compiling reports on website activity for website operators and providing other services relating to website activity and Internet usage. Google may also transfer this information to third parties where required to do so by law, or where such third parties process the information on Google&#39;s behalf. Google will not associate the Users&rsquo; IP address with any other data held by Google.&nbsp;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">9.2.&nbsp;&nbsp;&nbsp;&nbsp;The Company and third parties may from time to time make software applications downloads available for the Users usage on or through the Services. These applications may separately access, and allow a third party to view, the Users identifiable information, such as name, User ID, device&rsquo;s IP Address or other information such as what game played during any given session, and any cookies that the Users may previously have installed or that were installed for the Users by a third party software application or website. Additionally, these applications may ask the Users to provide additional information directly to third parties. Third party products or services provided through these applications are not owned or controlled by the Company. The Users are encouraged to read the terms and other policies published by such third parties on their websites or otherwise.&nbsp;<br />
+&nbsp;<br />
+&nbsp;<br />
+&nbsp;</span></p>
+
+                <p><span style="font-size:14px">10.&nbsp;&nbsp;&nbsp;&nbsp;Disclaimer Regarding Security And Third Party Sites</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">10.1.&nbsp;&nbsp;&nbsp;&nbsp;The Company does not guarantee the security of Personal Information and Sensitive Personal Data and Information and/or other information that the Users provide on third party sites. The Company has implemented a variety of security measures to maintain the safety of Personal Information and Sensitive Personal Data or Information that is in the Company&rsquo;s possession or control. Personal Information and Sensitive Personal Data and Information is contained behind secured networks and is only accessible by a limited number of persons who have special access rights to such systems, and are required to keep the Personal Information and Sensitive Personal Data or Information confidential. When the Users place orders or access Personal Information and Sensitive Personal Data or Information, the Company offer the use of a secure server. All Personal Information and Sensitive Personal Data or Information or sensitive information the Users supply is encrypted into the Company&rsquo;s databases to be only accessed as stated above.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">10.2.&nbsp;&nbsp;&nbsp;&nbsp;To provide the Users with increased value, the Company may choose various third party websites to link to, and frame within, the Site or Games. The Company may also participate in co-branding and other relationships to offer e-commerce and other services and features to the visitors. These linked sites have separate and independent privacy policies as well as security arrangements. Even if the third party is affiliated with the Company, the Company shall have no control over these linked sites, as each of which has separate privacy and data collection practices independent of the Company. Data collected by the Company&rsquo;s co-brand partners or third party web sites (even if offered on or through the Site or Games) may not be received by the Company.&nbsp;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">10.3.&nbsp;&nbsp;&nbsp;&nbsp;The Company therefore have no responsibility or liability for the content, security arrangements (or lack thereof) and activities of these linked sites. These linked sites are only for the Users&rsquo; convenience and therefore the Users can access them at their own risk. Nonetheless, the Company seeks to protect the integrity of the Site and Games and the links placed upon each of them and therefore welcome any feedback about these linked sites (including, without limitation, if a specific link does not work).<br />
+&nbsp;<br />
+&nbsp;<br />
+&nbsp;<br />
+&nbsp;</span></p>
+
+                <p><span style="font-size:14px">11.&nbsp;&nbsp;&nbsp;&nbsp;Transfer Of Information Overseas&nbsp;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">11.1.&nbsp;&nbsp;&nbsp;&nbsp;The Users Personal Information and/or other information may be transferred to, stored or processed outside of the Users&rsquo; country. The Company shall only transfer such information overseas in accordance with Privacy Laws and this Privacy Policy. By accepting this Policy, the Users agree to the cross-border transfer of such information to where the Company&rsquo;s developers, servers and/or databases are located. As different jurisdictions may have different data protection requirements, the Company shall take steps to implement adequate safeguards to protect the Personal Information and Sensitive Personal Data or Information transferred, stored or processed outside of the Users&rsquo; country.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">11.2.&nbsp;&nbsp;&nbsp;&nbsp;The Company shall transfer Personal Information and Sensitive Personal Data or Information or sensitive Personal Information and Sensitive Personal Data or Information to any other body corporate or a person in Taiwan, or located in any other region, that ensures the same level of data protection that is adhered to by the Company as provided for under Privacy Laws. The transfer may be allowed only if it is necessary for the performance of the lawful contract between the body corporate or any person on its behalf and the Company or where the Users have consented to data transfer.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">11.3.&nbsp;&nbsp;&nbsp;&nbsp;The Company shall transfer such information overseas in accordance with Privacy Laws, and the Users hereby consent to such transfer and processing.<br />
+&nbsp;<br />
+&nbsp;<br />
+&nbsp;</span></p>
+
+                <p><span style="font-size:14px">12.&nbsp;&nbsp;&nbsp;&nbsp;Withdrawal Of Consent, Request Access To Or Update Information&nbsp;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">12.1.&nbsp;&nbsp;&nbsp;&nbsp;Withdrawing Consent:</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">12.1.1.&nbsp;&nbsp;&nbsp;&nbsp;The Users may withdraw their consent for the collection, use and/or disclosure and/or request deletion of their Personal Information in the possession or control of the Company, by sending an email to the Company at <a href="mailto:global-service@softstargames.com.tw">global-service@softstargames.com.tw</a>. The Company shall process such requests in accordance with this Privacy Policy and the Company&rsquo;s obligations under applicable Privacy Laws and other applicable laws.&nbsp;</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">12.1.2.&nbsp;&nbsp;&nbsp;&nbsp;However, the Users withdrawal of consent and/or request to delete Personal Information and Sensitive Personal Data and Information in the Company&rsquo;s possession or control may mean that the Company may not be able to continue providing the Services, and may need to terminate the Users existing relationship and/or the contract with the Company.</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">12.2.&nbsp;&nbsp;&nbsp;&nbsp;Requesting Access to, or Correction of Personal Information and Sensitive Personal Data or Information</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">12.2.1.&nbsp;&nbsp;&nbsp;&nbsp;The Company will need enough information from the Users in order to ascertain identity as well as the nature of request so as to be able to deal with the request. Please submit the written request by sending an email to the Company. In addition, where required by law, the Company will take steps to inform any third parties who have received or used Personal Information of such correction.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">12.2.2.&nbsp;&nbsp;&nbsp;&nbsp;Where permitted under applicable law, the Company reserves the right to reject certain requests and/or may charge a reasonable fee for the handling and processing of the request to access Personal Information. In such cases, the Company shall inform the Users and will provide a written estimate of any applicable fees. Subject to applicable law, the Company will provide the Users the requested Personal Information within a reasonable time after the payment of the applicable fees.</span></p>
+
+                <p style="margin-left:80px"><span style="font-size:14px">12.2.3.&nbsp;&nbsp;&nbsp;&nbsp;Please submit the written request by sending an email to the Company. Subject to applicable law, the Company reserves the right to only respond to data subject requests submitted in accordance with this Privacy Policy.<br />
+&nbsp;<br />
+&nbsp;<br />
+&nbsp;</span></p>
+
+                <p><span style="font-size:14px">13.&nbsp;&nbsp;&nbsp;&nbsp;Access to/ Updating Personal Information and Sensitive Personal Data or Information</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">13.1.&nbsp;&nbsp;&nbsp;&nbsp;The Users may contact <a href="mailto:global-service@softstargames.com.tw">global-service@softstargames.com.tw</a>, in order to view and change the Personal Information and Sensitive Personal Data or Information provided within the Site. The Users may also ask to erase, restrict or port their Personal Information and Sensitive Personal Data or Information and further intimate objections, if any, to use of Users&rsquo; Personal Information and Sensitive Personal Data or Information by the Company. Additionally, Users may access information the Company holds about Users, and request a correction where data is incorrect or a deletion of the data, unless the Company has to retain the data for legal reasons.&nbsp;</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">13.2.&nbsp;&nbsp;&nbsp;&nbsp;Users are solely responsible for the accuracy of the Personal Information and Sensitive Personal Data or Information provided, and for any changes, updates or modifications to such information.&nbsp;<br />
+&nbsp;<br />
+&nbsp;<br />
+&nbsp;</span></p>
+
+                <p><span style="font-size:14px">14.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CONTACT US</span></p>
+
+                <p style="margin-left:40px"><span style="font-size:14px">14.1.&nbsp;&nbsp;&nbsp;&nbsp;Any questions, clarification, issues or grievance in relation to the collection and processing of the Personal Information or with respect to this Privacy Policy, the Users may reach out to the Company at:<br />
+<a href="mailto:global-service@softstargames.com.tw">global-service@softstargames.com.tw</a>&nbsp;<br />
+The Company shall respond to the concerns and queries at the earliest and in compliance with applicable law. For more information on grievance redressal mechanism, please see the Terms of Services of this Site.<br />
+&nbsp;<br />
+&nbsp;<br />
+&nbsp;<br />
+&nbsp;<br />
+&nbsp;<br />
+&nbsp;</span></p>
+
+                <p><span style="font-size:14px">SITE DISCLAIMER<br />
+&nbsp;<br />
+By continuing to access this Site, the Users hereby confirm that the Users has read and understood the latest versions of the Privacy Policy and the Terms of Service and confirm unconditional acceptance of the same.</span><br />
+                    &nbsp;</p>
+
+
+
+            </div>
+        </div>
+    </div>
+</div>
+<div class="footerDivOther">
+<div class="toTopBtn oneSizeBg"></div>
+<div class="footerLine oneSizeBg"></div>
+<div class="footerDiv">
+    <div class="topDiv">
+        <div class="treatyDiv">
+            <a class="oneSizeHover" href="privacy" aria-label="" target="_blank" data-i18n="[html]footer.privacy_policy">Privacy Policy</a>
+            <a class="oneSizeHover" href="terms-of-service" aria-label="" target="_blank" data-i18n="[html]footer.terms_of_service">Terms of service</a>
+            <a class="oneSizeHover" href="rules-of-conduct" aria-label="" target="_blank" data-i18n="[html]footer.rules_of_conduct">Rules of conduct</a>
+        </div>
+        <div class="logoDiv">
+            <span class="logoDivBox"><img src="skin/img/pt/softstar_logo.png" alt="SNK LOFTSTAR logo" loading="lazy"></span>
+            <span class="logoDivBox logoDivBox">
+                <img id="footer_pt" src="skin/img/logo.png"  alt="SNK logo" loading="lazy">
+                <img id="footer_en" src="skin/img/logo_en.png" alt="SNK logo" loading="lazy">
+            </span>
+        </div>
+        <div class="userDiv">
+            <div class="langDiv">
+    <div class="dropdown" id="#langDropDown">
+        <a class="btn btn-secondary dropdown-toggle langMenuLink" href="javascript:void(0);" role="button" id="langMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+            Português
+        </a>
+
+        <ul class="dropdown-menu" aria-labelledby="langMenuLink">
+            <li><a class="dropdown-item languageSel" href="javascript:void(0);" data-id="pt">Português</a></li>
+            <li><a class="dropdown-item languageSel" href="javascript:void(0);" data-id="en">English</a></li>
+        </ul>
+    </div>
+</div>
+<div class="socialDiv">
+    <div class="socialDivBox">
+        <a href="https://www.facebook.com/61558467177354" class="socialDivBtn oneSizeBg oneSizeHover social_meta" aria-label="SNK meta" target="_blank"></a>
+        <a href="https://www.instagram.com/snkfightinggeneration" class="socialDivBtn oneSizeBg oneSizeHover social_ig" aria-label="SNK ig" target="_blank"><div class=""></div></a>
+        <a href="https://www.youtube.com/channel/UCU4TV7Ep3SrqcTrlubDIsEw" class="socialDivBtn oneSizeBg oneSizeHover social_youtube" aria-label="SNK youtube" target="_blank"><div class=""></div></a>
+        <a href="https://www.tiktok.com/@snkfightinggeneration" class="socialDivBtn oneSizeBg oneSizeHover social_tiktok" aria-label="SNK tiktok" target="_blank"><div class=""></div></a>
+    </div>
+</div>        </div>
+    </div>
+
+    <div class="bottomDiv">
+        <div class="copyDiv"><span>©SNK CORPORATION ALL RIGHTS RESERVED. ©SOFTSTAR GAMES ALL RIGHTS RESERVED.</span></div>
+    </div>
+</div></div>
+<script src="skin/js/jquery-3.6.0.min.js"></script>
+<script src="skin/js/bootstrap-5.1.3/js/bootstrap.bundle.min.js"></script>
+<script src="skin/js/i18next-1.11.2/i18next-1.11.2.min.js"></script>
+<script src="skin/js/lang.js?v=24050201"></script>
+<script src="skin/js/OverlayScrollbars.js"></script>
+<script src="skin/js/top.js"></script>
+<script src="skin/js/other.js"></script>
+</body>
+</html>

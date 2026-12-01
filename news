@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">-->
+<meta name="description" content="SNK: Fighting generation Website">
+<meta name="thumbnail" content="">
+<meta name="keywords" content="SNK,Fighting generation">
+<meta property="og:type" content="website">
+<meta property="og:url" content="">
+<meta property="og:site_name" content="">
+<meta property="og:title" content="SNK: Fighting generation Website">
+<meta property="og:description" content="">
+<meta property="og:image" content="">
+
+<link rel="icon" type="image/png" href="skin/img/favicon.ico" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto+Flex:opsz,wdth,wght@8..144,25..151,100..1000&display=swap" rel="stylesheet">
+
+    <title>SNK: Fighting Masters - News</title>
+    <link rel="stylesheet" type="text/css" href="skin/css/bootstrap-5.1.3/css/bootstrap.min.css" >
+<link rel="stylesheet" type="text/css" href="skin/css/OverlayScrollbars.css">
+<link rel="stylesheet" type="text/css" href="skin/css/common.css">    <link rel="stylesheet" href="skin/css/pagination.css" />
+    <link rel="stylesheet" href="skin/css/other.css">
+    <link rel="stylesheet" href="skin/css/news.css">
+</head>
+<body>
+<div class="other_top">
+    <div class="headerBar headerBarPC">
+    <div class="headerBarFront">
+        <div class="headerBarLogo oneSizeBg">
+            <a href="index.html" aria-label="SNK home"><div></div></a>
+        </div>
+        <div class="headerBarMenu">
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" href="news" aria-label="" target="_blank" data-i18n="nav.news">News</a></div>
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" data-name="section_role" href="javascript:void(0);" data-id="2" aria-label="" data-i18n="nav.character">Character</a></div>
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" data-name="section_world" href="javascript:void(0);" data-id="3" aria-label="" data-i18n="nav.world">World</a></div>
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" data-name="section_gaming" href="javascript:void(0);" data-id="4" aria-label="" data-i18n="nav.gaming">Gaming</a></div>
+</div>    </div>
+    <div class="headerBarBefore">
+        <div class="langDiv">
+    <div class="dropdown" id="#langDropDown">
+        <a class="btn btn-secondary dropdown-toggle langMenuLink" href="javascript:void(0);" role="button" id="langMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+            Português
+        </a>
+
+        <ul class="dropdown-menu" aria-labelledby="langMenuLink">
+            <li><a class="dropdown-item languageSel" href="javascript:void(0);" data-id="pt">Português</a></li>
+            <li><a class="dropdown-item languageSel" href="javascript:void(0);" data-id="en">English</a></li>
+        </ul>
+    </div>
+</div>
+<div class="socialDiv">
+    <div class="socialDivBox">
+        <a href="https://www.facebook.com/61558467177354" class="socialDivBtn oneSizeBg oneSizeHover social_meta" aria-label="SNK meta" target="_blank"></a>
+        <a href="https://www.instagram.com/snkfightinggeneration" class="socialDivBtn oneSizeBg oneSizeHover social_ig" aria-label="SNK ig" target="_blank"><div class=""></div></a>
+        <a href="https://www.youtube.com/channel/UCU4TV7Ep3SrqcTrlubDIsEw" class="socialDivBtn oneSizeBg oneSizeHover social_youtube" aria-label="SNK youtube" target="_blank"><div class=""></div></a>
+        <a href="https://www.tiktok.com/@snkfightinggeneration" class="socialDivBtn oneSizeBg oneSizeHover social_tiktok" aria-label="SNK tiktok" target="_blank"><div class=""></div></a>
+    </div>
+</div>    </div>
+</div>
+
+
+<div class="headerBar headerBarM">
+    <div class="headerBarFront">
+        <div class="headerBarLogo oneSizeBg">
+            <a href="index.html" aria-label="SNK home"><div></div></a>
+        </div>
+    </div>
+    <div class="headerBarMenuBtn oneSizeBg close"></div>
+
+    <div class="headerBarMenuBox close">
+        <div class="headerBarMenu">
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" href="news" aria-label="" target="_blank" data-i18n="nav.news">News</a></div>
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" data-name="section_role" href="javascript:void(0);" data-id="2" aria-label="" data-i18n="nav.character">Character</a></div>
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" data-name="section_world" href="javascript:void(0);" data-id="3" aria-label="" data-i18n="nav.world">World</a></div>
+    <div class="headerBarMenuTag"><a class="navList oneSizeHover" data-name="section_gaming" href="javascript:void(0);" data-id="4" aria-label="" data-i18n="nav.gaming">Gaming</a></div>
+</div>
+        <div class="langDiv">
+    <div class="dropdown" id="#langDropDown">
+        <a class="btn btn-secondary dropdown-toggle langMenuLink" href="javascript:void(0);" role="button" id="langMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+            Português
+        </a>
+
+        <ul class="dropdown-menu" aria-labelledby="langMenuLink">
+            <li><a class="dropdown-item languageSel" href="javascript:void(0);" data-id="pt">Português</a></li>
+            <li><a class="dropdown-item languageSel" href="javascript:void(0);" data-id="en">English</a></li>
+        </ul>
+    </div>
+</div>
+<div class="socialDiv">
+    <div class="socialDivBox">
+        <a href="https://www.facebook.com/61558467177354" class="socialDivBtn oneSizeBg oneSizeHover social_meta" aria-label="SNK meta" target="_blank"></a>
+        <a href="https://www.instagram.com/snkfightinggeneration" class="socialDivBtn oneSizeBg oneSizeHover social_ig" aria-label="SNK ig" target="_blank"><div class=""></div></a>
+        <a href="https://www.youtube.com/channel/UCU4TV7Ep3SrqcTrlubDIsEw" class="socialDivBtn oneSizeBg oneSizeHover social_youtube" aria-label="SNK youtube" target="_blank"><div class=""></div></a>
+        <a href="https://www.tiktok.com/@snkfightinggeneration" class="socialDivBtn oneSizeBg oneSizeHover social_tiktok" aria-label="SNK tiktok" target="_blank"><div class=""></div></a>
+    </div>
+</div>    </div>
+</div></div>
+<div class="outerBox oneSizeBg">
+
+    <div class="bgImgDiv"></div>
+    <div class="pageDiv">
+        <div class="pageTopDiv">
+            <div class="breadcrumbDiv">
+                <nav style="--bs-breadcrumb-divider: '>';" aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="index.html" aria-label="SNK website" data-i18n="breadcrumb.home">home</a></li>
+                        <li class="breadcrumb-item active" aria-current="page" data-i18n="breadcrumb.news">news</li>
+                    </ol>
+                </nav>
+            </div>
+
+            <div class="titleDiv">
+                <span class="titleBottom"></span>
+                <span class="titleFront oneSizeBg"> </span>
+                <span class="titleImgBgDiv oneSizeBg"></span>
+            </div>
+        </div>
+        <div class="contentBox">
+            <div class="newsListBoxDiv">
+                <div class="newsListBox">
+                    <div class="newsListTag">
+                        <span class="newsListTagImg newsListTagNews active" id="newsListTagNews" data-name="all" data-i18n="news.all">News</span>
+                        <span class="newsListTagImg newsListTagPress" id="newsListTagPress" data-name="news" data-i18n="news.news">Press</span>
+                        <span class="newsListTagImg newsListTagEvent" id="newsListTagEvent" data-name="events" data-i18n="news.events">Event</span>
+                        <span class="newsListTagImg newsListTagSystem" id="newsListTagSystem" data-name="system" data-i18n="news.system">System</span>
+                    </div>
+                    <div class="newsList">
+                        <ul id="newsListUL"></ul>
+                    </div>
+                    <div class="paginationDiv">
+                        <div class="paginationItem paginationPrev"><</div>
+                        <div class="paginationItem active" data-page="1">1</div>
+                        <div class="paginationItem" data-page="2">2</div>
+                        <div class="paginationItem paginationNext">></div>
+                    </div>
+                   
+<!--                    <div class="paginationDiv">-->
+<!--                        <div id="data-container"></div>-->
+<!--                        <div id="pagination-container"></div>-->
+<!--                    </div>-->
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<div class="footerDivOther">
+    <div class="toTopBtn oneSizeBg"></div>
+<div class="footerLine oneSizeBg"></div>
+<div class="footerDiv">
+    <div class="topDiv">
+        <div class="treatyDiv">
+            <a class="oneSizeHover" href="privacy" aria-label="" target="_blank" data-i18n="[html]footer.privacy_policy">Privacy Policy</a>
+            <a class="oneSizeHover" href="terms-of-service" aria-label="" target="_blank" data-i18n="[html]footer.terms_of_service">Terms of service</a>
+            <a class="oneSizeHover" href="rules-of-conduct" aria-label="" target="_blank" data-i18n="[html]footer.rules_of_conduct">Rules of conduct</a>
+        </div>
+        <div class="logoDiv">
+            <span class="logoDivBox"><img src="skin/img/pt/softstar_logo.png" alt="SNK LOFTSTAR logo" loading="lazy"></span>
+            <span class="logoDivBox logoDivBox">
+                <img id="footer_pt" src="skin/img/logo.png"  alt="SNK logo" loading="lazy">
+                <img id="footer_en" src="skin/img/logo_en.png" alt="SNK logo" loading="lazy">
+            </span>
+        </div>
+        <div class="userDiv">
+            <div class="langDiv">
+    <div class="dropdown" id="#langDropDown">
+        <a class="btn btn-secondary dropdown-toggle langMenuLink" href="javascript:void(0);" role="button" id="langMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+            Português
+        </a>
+
+        <ul class="dropdown-menu" aria-labelledby="langMenuLink">
+            <li><a class="dropdown-item languageSel" href="javascript:void(0);" data-id="pt">Português</a></li>
+            <li><a class="dropdown-item languageSel" href="javascript:void(0);" data-id="en">English</a></li>
+        </ul>
+    </div>
+</div>
+<div class="socialDiv">
+    <div class="socialDivBox">
+        <a href="https://www.facebook.com/61558467177354" class="socialDivBtn oneSizeBg oneSizeHover social_meta" aria-label="SNK meta" target="_blank"></a>
+        <a href="https://www.instagram.com/snkfightinggeneration" class="socialDivBtn oneSizeBg oneSizeHover social_ig" aria-label="SNK ig" target="_blank"><div class=""></div></a>
+        <a href="https://www.youtube.com/channel/UCU4TV7Ep3SrqcTrlubDIsEw" class="socialDivBtn oneSizeBg oneSizeHover social_youtube" aria-label="SNK youtube" target="_blank"><div class=""></div></a>
+        <a href="https://www.tiktok.com/@snkfightinggeneration" class="socialDivBtn oneSizeBg oneSizeHover social_tiktok" aria-label="SNK tiktok" target="_blank"><div class=""></div></a>
+    </div>
+</div>        </div>
+    </div>
+
+    <div class="bottomDiv">
+        <div class="copyDiv"><span>©SNK CORPORATION ALL RIGHTS RESERVED. ©SOFTSTAR GAMES ALL RIGHTS RESERVED.</span></div>
+    </div>
+</div></div>
+<script src="skin/js/jquery-3.6.0.min.js"></script>
+<script src="skin/js/bootstrap-5.1.3/js/bootstrap.bundle.min.js"></script>
+<script src="skin/js/i18next-1.11.2/i18next-1.11.2.min.js"></script>
+<script src="skin/js/lang.js?v=24050201"></script>
+<script src="skin/js/OverlayScrollbars.js"></script>
+<script src="skin/js/top.js"></script>
+<script src="skin/js/pagination-2.6.0.js"></script>
+<script src="skin/js/news.js"></script>
+</body>
+</html>

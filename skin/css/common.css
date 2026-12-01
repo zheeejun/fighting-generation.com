@@ -1,0 +1,518 @@
+body{
+    font-family: "Roboto Flex", sans-serif;
+    background-color: black;
+}
+.oneSizeBg{
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+.oneSizeHover{
+    transition: all .3s ease-in-out;
+}
+.titleImgBgDiv {
+    background-image: url(../img/bg_img1.svg);
+    width: 1.5%;
+    height: 0;
+    padding-bottom: 8.5%;
+    display: inline-block;
+    -moz-transform: rotate(90deg);
+    -webkit-transform: rotate(90deg);
+    -o-transform: rotate(90deg);
+    -ms-transform: rotate(90deg);
+    transform: rotate(90deg);
+    position: absolute;
+    right: 35%;
+    margin-top: 6%;
+    z-index: 2;
+}
+
+
+.breadcrumbDiv .breadcrumb-item a{
+    color: white;
+    text-decoration: none;
+}
+.breadcrumbDiv .breadcrumb-item.active{
+    color: #fbbc04;
+}
+.breadcrumbDiv .breadcrumb-item+.breadcrumb-item::before {
+    color: white;
+}
+
+.langDiv .dropdown #langMenuLink{
+    background-color: unset;
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+.langDiv .dropdown .dropdown-menu {
+    background-color: black;
+    color: white;
+    border-color: #fbbc04;
+    border-radius: 0;
+}
+.langDiv .dropdown .dropdown-item {
+    color: white;
+}
+.langDiv .dropdown .dropdown-item.active,
+.langDiv .dropdown .dropdown-item:active {
+    color: #fbbc04;
+    text-decoration: none;
+    background-color: unset;
+}
+.langDiv .dropdown .dropdown-item:focus,
+.langDiv .dropdown .dropdown-item:hover {
+    color: #fbbc04;
+    background-color: unset;
+}
+.socialDiv {
+    width: 50%;
+}
+.socialDiv .socialDivBox{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+}
+.socialDiv .socialDivBtn{
+    width: 5%;
+    height: 0;
+    padding-bottom: 5%;
+    margin: 0 2%;
+    display: inline-block;
+}
+.socialDiv .social_meta{
+    background-image: url(../img/header_btn_meta.svg);
+}
+.socialDiv .social_ig{
+    background-image: url(../img/header_btn_instagram.svg);
+}
+.socialDiv .social_youtube{
+    background-image: url(../img/header_btn_youtube.svg);
+}
+.socialDiv .social_tiktok{
+    background-image: url(../img/header_btn_tiktok.svg);
+}
+.socialDiv .social_meta:hover{
+    background-image: url(../img/header_btn_meta_h.svg);
+}
+.socialDiv .social_ig:hover{
+    background-image: url(../img/header_btn_instagram_h.svg);
+}
+.socialDiv .social_youtube:hover{
+    background-image: url(../img/header_btn_youtube_h.svg);
+}
+.socialDiv .social_tiktok:hover{
+    background-image: url(../img/header_btn_tiktok_h.svg);
+}
+.socialDiv .social_music{
+    background-image: url(../img/header_btn_music.svg);
+}
+.socialDiv .social_music.on{
+    background-image: url(../img/header_btn_music_h.svg);
+}
+
+
+
+.headerBar {
+    font-family: "Roboto Flex", sans-serif;
+    background-color: rgba(0, 0, 0, 0.6);
+    width: 100%;
+    padding: 1% 10%;
+    display: flex;
+    position: fixed;
+    z-index: 99;
+}
+.headerBar.headerBarM{
+    display: none;
+}
+.headerBar .headerBarFront,
+.headerBar .headerBarBefore{
+    display: flex;
+    width: 50%;
+}
+.headerBar .headerBarLogo {
+    background-image: url(../img/logo.png);
+    width: 13%;
+    height: 0;
+    padding-bottom: 9%;
+}
+:lang(en) .headerBar .headerBarLogo {
+    background-image: url(../img/logo_en.png);
+}
+.headerBar .headerBarLogo a div {
+    width: 100%;
+    height: 0;
+    padding-bottom: 69%;
+}
+.headerBar .headerBarMenuTag{
+    margin: 0 9%;
+}
+.headerBar .headerBarMenu {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 0 0 0 7%;
+}
+.headerBar .headerBarMenu a{
+    text-decoration: none;
+    color: white;
+    width: 25%;
+    font-family: "Roboto Flex", sans-serif;
+    font-weight: 900;
+    letter-spacing: 0.32px;
+}
+.headerBar .headerBarMenu a:hover,
+.headerBar .headerBarMenu a:focus{
+    color: #fbbc04;
+}
+.headerBar .headerBarBefore{
+    flex-direction: row;
+    align-items: center;
+}
+.headerBar .headerBarBefore .langDiv{
+    width: 70%;
+    text-align: right;
+}
+.headerBar .headerBarBefore .socialDiv {
+    width: 30%;
+}
+.headerBar .headerBarBefore .socialDiv .socialDivBox {
+    justify-content: flex-end;
+}
+.headerBar .headerBarBefore .socialDiv .socialDivBtn {
+    width: 1.4em;
+    padding-bottom: 1.4em;
+    margin: 0 4%;
+}
+.headerBar .headerBarBefore .socialDiv .socialDivBtn.social_music {
+    margin: 0 4% 0 8%;
+}
+
+
+/*footer*/
+.footerDivOther{
+    position: relative;
+}
+.footerDivOther .footerLine{
+    background-image: url(../img/footer_line.svg);
+    width: 100%;
+    height: 0;
+    padding-bottom: 3%;
+    position: absolute;
+}
+.footerDivOther .toTopBtn {
+    background-image: url(../img/button_top.svg);
+    width: 5%;
+    height: 0;
+    padding-bottom: 5%;
+    position: absolute;
+    bottom: 0;
+    right: 5%;
+    cursor: pointer;
+    z-index: 97;
+    top: -14%;
+}
+.footerDivOther .footerDiv {
+    background-color: black;
+    padding: 5% 0 0.5% 0;
+}
+
+
+.footerDiv .copyDiv{
+    font-family: "Roboto Flex", sans-serif;
+    width: 100%;
+    text-align: center;
+}
+.footerDiv .copyDiv span {
+    text-align: center;
+    font-size: .6em;
+    color: white;
+}
+.footerDiv .topDiv{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    padding: 1% 10%;
+}
+.footerDiv .topDiv .treatyDiv{
+    width: 33%;
+}
+.footerDiv .topDiv .treatyDiv a{
+    font-family: "Roboto Flex", sans-serif;
+    text-decoration: none;
+    color: white;
+    font-size: .9em;
+    margin: 0 2%;
+    font-weight: 900;
+}
+.footerDiv .topDiv .treatyDiv a:active,
+.footerDiv .topDiv .treatyDiv a:hover{
+    color: #fbbc04;
+}
+.footerDiv .topDiv .logoDiv {
+    width: 33%;
+    text-align: center;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+.footerDiv .topDiv .logoDivBox{
+    width: 25%;
+    margin: 0 2.5%;
+    display: inline-block;
+}
+.footerDiv .topDiv .logoDivBox{
+    width: 25%;
+    margin: 0 2.5%;
+    display: inline-block;
+}
+:lang(pt) .footerDiv .topDiv .logoDivBox #footer_pt{
+    display: block;
+}
+:lang(pt) .footerDiv .topDiv .logoDivBox #footer_en{
+    display: none;
+}
+:lang(en) .footerDiv .topDiv .logoDivBox #footer_en{
+    display: block;
+}
+:lang(en) .footerDiv .topDiv .logoDivBox #footer_pt{
+    display: none;
+}
+.footerDiv .topDiv .logoDivBox:nth-child(3){
+    width: 20%;
+}
+.footerDiv .topDiv .logoDivBox img{
+    width: 100%;
+}
+.footerDiv .userDiv {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 33%;
+}
+.footerDiv .userDiv .langDiv{
+    width: 60%;
+    text-align: right;
+}
+.footerDiv .userDiv .socialDiv {
+    width: 30%;
+    margin: 0 0 0 7%;
+}
+.footerDiv .userDiv .socialDiv .socialDivBtn {
+    width: 1.4em;
+    height: 0;
+    padding-bottom: 1.4em;
+    margin: 0 6%;
+    display: inline-block;
+}
+.footerDiv .userDiv .socialDiv .social_music,
+.footerDiv .logoDivBox.logoDivBoxPt{
+    display: none;
+}
+
+
+/*pt*/
+:lang(pt) .titleImgBgDiv {
+    display: none !important;
+}
+:lang(pt) .footerDiv .topDiv .treatyDiv a {
+    display: inline-block;
+    text-align: center;
+    margin: 0 4%;
+}
+
+
+/*mobile*/
+@media screen and (max-width:991px){
+
+    .titleImgBgDiv {
+        display: none !important;
+    }
+
+    .headerBar.headerBarPC{
+        display: none;
+    }
+    .headerBar.headerBarM{
+        display: block;
+        position: fixed;
+        z-index: 99;
+        background-color: #0c0c0c;
+    }
+    .headerBar.headerBarM .headerBarLogo {
+        width: 25%;
+        padding-bottom: 20%;
+        margin: 0 auto;
+    }
+    .headerBar.headerBarM .headerBarFront {
+        width: 100%;
+    }
+    .headerBar.headerBarM .headerBarMenuBtn {
+        background-image: url(../img/bar_nav.svg);
+        top: 20%;
+        right: 5%;
+        width: 10%;
+        height: 0;
+        padding-bottom: 10%;
+        position: absolute;
+        cursor: pointer;
+    }
+    .headerBar.headerBarM .headerBarMenuBox {
+        background-color: rgba(0, 0, 0, 0.8);
+        position: absolute;
+        top: 100%;
+        right: 0;
+        width: 45%;
+        height: 100vh;
+        padding: 10% 0;
+        z-index: 98;
+        display: flex;
+        transition: all .3s ease-in-out;
+    }
+    .headerBar.headerBarM .headerBarMenuBox.close {
+        right: -45%;
+    }
+    .headerBar.headerBarM .headerBarMenu {
+        flex-direction: column;
+        margin: 0;
+    }
+    .headerBar.headerBarM .headerBarMenu a {
+        color: white;
+        font-size: 5vw;
+    }
+    .headerBar.headerBarM .headerBarMenuTag {
+        margin: 10% 9%;
+    }
+
+    .headerBar.headerBarM .langDiv {
+        margin-top: 10%;
+    }
+    .headerBar.headerBarM .langDiv .dropdown-menu {
+        position: relative !important;
+        transform: translate(0px, 0px) !important;
+        border: none;
+        min-width: 100%;
+        background-color: unset;
+    }
+    .headerBar.headerBarM .langDiv ul li {
+        text-align: center;
+        margin: 5% 0;
+    }
+    .headerBar.headerBarM .langDiv .dropdown .dropdown-item {
+        color: white;
+        font-size: 5vw;
+        font-weight: 900;
+    }
+    .headerBar.headerBarM .langDiv .dropdown #langMenuLink {
+        font-size: 5vw;
+        font-weight: 900;
+        width: 100%;
+    }
+    .headerBar.headerBarM .socialDiv {
+        width: 100%;
+        margin-top: 10%;
+        margin-bottom: 15%;
+    }
+    .headerBar.headerBarM .socialDiv .socialDivBox {
+        flex-direction: column;
+    }
+    .headerBar.headerBarM .socialDiv .socialDivBtn {
+        width: 15%;
+        padding-bottom: 15%;
+        margin: 7% 2%;
+    }
+    .headerBar.headerBarM .socialDiv .social_music {
+        display: none;
+    }
+
+
+    /*footer*/
+    .footerLine .toTopBtn {
+        width: 7%;
+        padding-bottom: 7%;
+        bottom: -13.5%;
+    }
+    .footerDiv .topDiv {
+        padding: 1% 2%;
+        flex-wrap: wrap;
+    }
+    .footerDiv .topDiv .treatyDiv {
+        order: 3;
+        width: 100%;
+        text-align: center;
+        margin: 5% auto 3% auto;
+    }
+    .footerDiv .topDiv .logoDiv {
+        width: 66%;
+        display: flex;
+        align-items: center;
+    }
+    .footerDiv .topDiv .logoDiv .logoDivBox{
+        text-align: center;
+    }
+    .footerDiv .topDiv .logoDiv .logoDivBox:nth-child(1){
+        order: 2;
+        width: 50%;
+    }
+    .footerDiv .topDiv .logoDiv .logoDivBox:nth-child(3) {
+        width: 50%;
+    }
+    .footerDiv .topDiv .logoDiv .logoDivBox img {
+        width: 80%;
+    }
+    .footerDiv .topDiv .logoDiv .logoDivBox:nth-child(3) img {
+        width: 65%;
+    }
+    .footerDiv .topDiv .userDiv {
+        width: 33%;
+        justify-content: space-evenly;
+    }
+    .footerDiv .topDiv .userDiv .socialDiv {
+        width: 100%;
+    }
+    .footerDiv .langDiv{
+        display: none;
+    }
+    .footerDiv .copyDiv span {
+        font-size: 0.7em;
+    }
+    .footerDiv .topDiv .treatyDiv a {
+        margin: 0 1%;
+    }
+    .footerDivOther .footerLine {
+        background-image: url(../img/footer_line.svg);
+        width: 100%;
+        height: 0;
+        padding-bottom: 4%;
+        background-size: cover;
+        position: absolute;
+    }
+    .footerDivOther .toTopBtn {
+        background-image: url(../img/button_top.svg);
+        width: 9%;
+        height: 0;
+        padding-bottom: 9%;
+        position: absolute;
+        bottom: 0;
+        right: 5%;
+        cursor: pointer;
+        z-index: 97;
+        top: -7%;
+    }
+    .footerDivOther .footerDiv {
+        background-color: black;
+        padding: 5% 0 0.5% 0;
+    }
+
+
+    :lang(pt) .footerDiv .logoDivBoxPt{
+        width: 50%;
+    }
+}
+
+
+
+
+
