@@ -1,0 +1,141 @@
+html, body { height: auto; overflow-x: hidden; overflow-y: auto; color: white; }
+[hidden], .loadBg { display: none !important; }
+.headerBar { background: rgba(0,0,0,.86); }
+#fullview > .section { height: auto !important; min-height: 100vh; overflow: hidden; position: relative; padding: 110px 7% 60px; scroll-margin-top: 70px; }
+#fullview > .section_footer { min-height: 0; padding: 60px 0 0; overflow: visible; }
+.section_bg { background-size: cover; }
+.section_banner { background-image: url(../img/index_bg1.jpg); display: flex !important; align-items: center; justify-content: center; }
+.section_news { background-image: url(../img/index_bg2.png); }
+.section_role { background-image: url(../img/index_bg3.png); }
+.section_world { background-image: url(../img/index_bg4.png); }
+.section_gaming { background-image: url(../img/index_bg5.jpg); }
+.section_bannerBox { width: min(1050px, 100%); margin: 4vh auto 0; }
+.section_banner_img { padding: 2%; background-image: url(../img/index_banner_frame.png); }
+.bannerOpDiv video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.section_banner_plat { display: flex; justify-content: center; gap: 20px; margin-top: 28px; }
+.section_banner_plat a { width: 200px; max-width: 44%; }
+.section_banner_platImg { aspect-ratio: 3.3; }
+.section_banner_platImg_android, .section_platImg_android { background-image: url(../img/btn_google.svg); }
+.section_banner_platImg_ios, .section_platImg_ios { background-image: url(../img/btn_ios.svg); }
+:lang(pt) .section_banner_platImg_android, :lang(pt) .section_platImg_android { background-image: url(../img/pt/btn_google.svg); }
+:lang(pt) .section_banner_platImg_ios, :lang(pt) .section_platImg_ios { background-image: url(../img/pt/btn_ios.svg); }
+.section_plat { position: fixed; right: 12px; bottom: 18px; width: 120px; z-index: 50; }
+.section_platImg { aspect-ratio: 3.3; margin-top: 8px; }
+.section_plat > a:first-child { display: none; }
+.section_titleDiv { width: min(560px, 80%); height: 100px; margin: 0 auto 35px; background-size: contain; }
+.section_news_title { background-image: url(../img/title_news.svg); }
+.section_role_title { background-image: url(../img/title_role.svg); }
+.section_world_title { background-image: url(../img/title_world.svg); }
+.section_gaming_title { background-image: url(../img/title_gaming.svg); }
+:lang(pt) .section_news_title { background-image: url(../img/pt/title_index_news.svg); }
+:lang(pt) .section_role_title { background-image: url(../img/pt/title_role.svg); }
+:lang(pt) .section_world_title { background-image: url(../img/pt/title_world.svg); }
+:lang(pt) .section_gaming_title { background-image: url(../img/pt/title_gaming.svg); }
+.newsDiv { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; max-width: 1200px; margin: auto; align-items: center; }
+.newsBanner { display: none; }
+.newsBanner_swiper { min-width: 0; }
+.newsBannerBoxIn img { width: 100%; }
+.newsListBoxDiv { padding: 25px; background: rgba(0,0,0,.82); border: 1px solid #d69b25; }
+.newsListTag { display: flex; gap: 20px; border-bottom: 1px solid #d69b25; padding-bottom: 15px; flex-wrap: wrap; }
+.newsListTagImg { cursor: pointer; }
+.newsListTagImg.active { color: #fbbc04; }
+.newsList ul { list-style: none; min-height: 140px; padding: 20px 0; }
+.newsListBtn a { display: block; width: 150px; margin-left: auto; }
+.newsListBtnImg { display: block; height: 48px; background-image: url(../img/btn_seemore.svg); }
+:lang(pt) .newsListBtnImg { background-image: url(../img/pt/btn_seemore.svg); }
+.swiper-container { width: 100%; max-width: 1200px; }
+.swiper-button-next, .swiper-button-prev { width: 38px; height: 60px; background-size: contain; }
+.swiper-button-next { background-image: url(../img/btn_next.svg); }
+.swiper-button-prev { background-image: url(../img/btn_prev.svg); }
+.swiper-pagination { position: relative; margin-top: 20px; bottom: 0 !important; }
+.swiper-pagination-bullet { background: white; opacity: .6; width: 12px; height: 12px; }
+.swiper-pagination-bullet-active { background: #fbbc04; opacity: 1; }
+.roleBoxIn { display: flex; align-items: center; justify-content: center; min-height: 520px; padding: 0 55px; }
+.roleBgImg { width: 58%; }
+.roleBgImg img { width: 100%; max-height: 65vh; object-fit: contain; }
+.roleDataBox { width: 40%; }
+.section_role_name_title { width: 100%; height: 100px; }
+.roleDataBoxVideo { display: none; }
+.roleDataBoxSkill { display: flex; flex-direction: column; gap: 15px; }
+.roleDataBoxSkillImg { width: 100%; aspect-ratio: 4; background-size: contain; }
+.worldBoxVideo { width: min(800px, 80%); margin: auto; position: relative; }
+.worldBoxVideo .btn { display: block; background: transparent; border: 0; padding: 0; width: 100%; }
+.videoImg { aspect-ratio: 16 / 9; border: 2px solid #d69b25; position: relative; }
+.videoImg::after { content: ''; position: absolute; inset: 0; background: url(../img/button_play.svg) center / 70px no-repeat; }
+.worldBoxWorldText { height: 65px; margin: 15px auto; background-size: contain; }
+.worldVideo .modal-dialog { max-width: 1000px; margin: 80px auto; padding: 15px; }
+.worldVideo .modal-content { background-color: #111; border: 1px solid #d69b25; padding: 25px; }
+.worldVideo video { width: 100%; }
+.worldVideo .btn-close { align-self: flex-end; filter: invert(1); margin-bottom: 15px; }
+.introDivText { padding: 20px 0; line-height: 1.7; }
+#gameIntro .swiper-slide { padding: 0 65px; }
+#gameIntro img { width: 100%; max-height: 65vh; object-fit: contain; }
+.gameImg_pt { display: none; }
+:lang(pt) .gameImg_pt { display: block; }
+:lang(pt) .gameImg_e { display: none; }
+.section_footer .footerLine { height: 30px; background-image: url(../img/footer_line.svg); }
+.section_footer .toTopBtn { width: 65px; height: 65px; position: absolute; top: 0; right: 5%; background-image: url(../img/button_top.svg); cursor: pointer; }
+@media (max-width: 991px) {
+    #fullview > .section { min-height: 0; padding: 100px 5% 55px; }
+    #fullview > .section_banner { min-height: 100svh; background-image: url(../img/mobile/index_bg1.jpg); }
+    :lang(pt) #fullview > .section_banner { background-image: url(../img/pt/mobile/index_bg1.jpg); }
+    .section_news { background-image: url(../img/mobile/index_bg2.png); }
+    .section_gaming { background-image: url(../img/mobile/index_bg5.jpg); }
+    .section_titleDiv { height: 75px; }
+    .section_plat { display: none; }
+    .newsDiv { grid-template-columns: 1fr; }
+    .roleBoxIn { flex-direction: column; padding: 0 25px; }
+    .roleBgImg { width: 100%; }
+    .roleBgImg img { max-height: 50vh; }
+    .roleDataBox { width: 90%; }
+    .roleDataBoxSkill { flex-direction: row; }
+    .roleDataBoxSkillImg { aspect-ratio: 2.5; }
+    .worldBoxVideo { width: 80%; }
+    #gameIntro .swiper-slide { padding: 0 35px; }
+    .swiper-button-next, .swiper-button-prev { width: 25px; height: 40px; }
+    .worldVideo .modal-dialog { margin: 65px auto; }
+    #fullview > .section_footer { padding: 50px 0 0; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.section_role_name_title1 { background-image: url(../img/role/role_name_1.svg); }
+.roleDataBoxSkillImg1_1 { background-image: url(../img/role/roleskill_1_1.png); }
+:lang(pt) .roleDataBoxSkillImg1_1 { background-image: url(../img/pt/role/roleskill_1_1.png); }
+.roleDataBoxSkillImg1_2 { background-image: url(../img/role/roleskill_1_2.png); }
+:lang(pt) .roleDataBoxSkillImg1_2 { background-image: url(../img/pt/role/roleskill_1_2.png); }
+.section_role_name_title2 { background-image: url(../img/role/role_name_2.svg); }
+.roleDataBoxSkillImg2_1 { background-image: url(../img/role/roleskill_2_1.png); }
+:lang(pt) .roleDataBoxSkillImg2_1 { background-image: url(../img/pt/role/roleskill_2_1.png); }
+.roleDataBoxSkillImg2_2 { background-image: url(../img/role/roleskill_2_2.png); }
+:lang(pt) .roleDataBoxSkillImg2_2 { background-image: url(../img/pt/role/roleskill_2_2.png); }
+.section_role_name_title3 { background-image: url(../img/role/role_name_3.svg); }
+.roleDataBoxSkillImg3_1 { background-image: url(../img/role/roleskill_3_1.png); }
+:lang(pt) .roleDataBoxSkillImg3_1 { background-image: url(../img/pt/role/roleskill_3_1.png); }
+.roleDataBoxSkillImg3_2 { background-image: url(../img/role/roleskill_3_2.png); }
+:lang(pt) .roleDataBoxSkillImg3_2 { background-image: url(../img/pt/role/roleskill_3_2.png); }
+.section_role_name_title4 { background-image: url(../img/role/role_name_4.svg); }
+.roleDataBoxSkillImg4_1 { background-image: url(../img/role/roleskill_4_1.png); }
+:lang(pt) .roleDataBoxSkillImg4_1 { background-image: url(../img/pt/role/roleskill_4_1.png); }
+.roleDataBoxSkillImg4_2 { background-image: url(../img/role/roleskill_4_2.png); }
+:lang(pt) .roleDataBoxSkillImg4_2 { background-image: url(../img/pt/role/roleskill_4_2.png); }
+.section_role_name_title5 { background-image: url(../img/role/role_name_5.svg); }
+.roleDataBoxSkillImg5_1 { background-image: url(../img/role/roleskill_5_1.png); }
+:lang(pt) .roleDataBoxSkillImg5_1 { background-image: url(../img/pt/role/roleskill_5_1.png); }
+.roleDataBoxSkillImg5_2 { background-image: url(../img/role/roleskill_5_2.png); }
+:lang(pt) .roleDataBoxSkillImg5_2 { background-image: url(../img/pt/role/roleskill_5_2.png); }
+.section_role_name_title6 { background-image: url(../img/role/role_name_6.svg); }
+.roleDataBoxSkillImg6_1 { background-image: url(../img/role/roleskill_6_1.png); }
+:lang(pt) .roleDataBoxSkillImg6_1 { background-image: url(../img/pt/role/roleskill_6_1.png); }
+.roleDataBoxSkillImg6_2 { background-image: url(../img/role/roleskill_6_2.png); }
+:lang(pt) .roleDataBoxSkillImg6_2 { background-image: url(../img/pt/role/roleskill_6_2.png); }
+.videoImg1 { background-image: url(../img/world_1.jpg); }
+.worldBoxWorldText1 { background-image: url(../img/world_text1.svg); }
+:lang(pt) .worldBoxWorldText1 { background-image: url(../img/pt/world_text1.svg); }
+.videoImg2 { background-image: url(../img/world_2.jpg); }
+.worldBoxWorldText2 { background-image: url(../img/world_text2.svg); }
+:lang(pt) .worldBoxWorldText2 { background-image: url(../img/pt/world_text2.svg); }
+.videoImg3 { background-image: url(../img/world_3.jpg); }
+.worldBoxWorldText3 { background-image: url(../img/world_text3.svg); }
+:lang(pt) .worldBoxWorldText3 { background-image: url(../img/pt/world_text3.svg); }
+.videoImg4 { background-image: url(../img/world_4.jpg); }
+.worldBoxWorldText4 { background-image: url(../img/world_text4.svg); }
+:lang(pt) .worldBoxWorldText4 { background-image: url(../img/pt/world_text4.svg); }

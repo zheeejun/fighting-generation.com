@@ -3,7 +3,7 @@ let nowPageNum = 1;
 let allPages = 1;
 
 // get value
-const getlangVal = localStorage.getItem('lang');
+let getlangVal = document.documentElement.lang === 'en' ? 'en' : 'pt';
 
 getNews('all',1,11,'C',getlangVal);
 function getNews(groupName,page,pageNum,device,lang){
@@ -59,7 +59,7 @@ function getNews(groupName,page,pageNum,device,lang){
 
 
         }else $('#newsListUL').html('<br>');
-    });
+    }).fail(showUnavailableNews);
 }
 
 // function paginationMethod(pageArr,html){
@@ -120,3 +120,15 @@ function toNewPages(nowPageNum){
     if(nowPageNum === 1) $('.paginationItemNum1').addClass('active');
     else $('.paginationItemNum'+nowPageNum).addClass('active');
 }
+
+function showUnavailableNews() {
+    $('#newsListUL').empty().append($('<li>').text(
+        getlangVal === 'en' ? 'News is unavailable in this local copy.' : 'As notícias não estão disponíveis nesta cópia local.'
+    ));
+    $('.paginationDiv').empty();
+}
+document.addEventListener('languagechange', function () {
+    getlangVal = document.documentElement.lang === 'en' ? 'en' : 'pt';
+    nowPageNum = 1;
+    getNews(newsTid, 1, 11, 'C', getlangVal);
+});
