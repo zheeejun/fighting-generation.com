@@ -25,6 +25,7 @@
 <link rel="stylesheet" type="text/css" href="skin/css/common.css">    <link rel="stylesheet" href="skin/css/pagination.css" />
     <link rel="stylesheet" href="skin/css/other.css">
     <link rel="stylesheet" href="skin/css/news.css">
+<link rel="stylesheet" href="skin/css/demo-news.css">
 </head>
 <body>
 <div class="other_top">
@@ -201,6 +202,7 @@
 <script src="skin/js/OverlayScrollbars.js"></script>
 <script src="skin/js/top.js"></script>
 <script src="skin/js/pagination-2.6.0.js"></script>
+<script src="skin/js/news-data.js"></script>
 <script src="skin/js/news.js"></script>
 </body>
 </html>
